@@ -5,7 +5,7 @@ Builds v1/ for the phone and signs it:
   v1/bank_catalog.json    copied from base/bank_catalog.json (the file cell B3 makes; you commit it there)
   v1/malware_c2_domains.txt   control servers of ANDROID malware (ThreatFox, last 90 days): "domain,family"   } need the
   v1/malware_apk_sha256.txt   SHA-256 of reported Android malware APKs (MalwareBazaar, last 365 days): "hash,family" } ABUSECH_KEY secret
-  v1/malware_c2_ips.txt   control servers of Android malware reached by IPv4 address (ThreatFox ip:port, last 30 days): "ip,family"
+  v1/malware_c2_ips.txt   control servers of Android malware reached by IPv4/IPv6 address (ThreatFox ip:port, last 30 days): "ip,family"
   v1/manifest.json        sequence number, time, and SHA-256 + size of each file
   v1/manifest.sig         ECDSA P-256 / SHA-256 signature of manifest.json (key: secret UPDATE_SIGNING_KEY)
 Nothing is re-signed when no file changed, so the phone only downloads real changes.
@@ -78,6 +78,16 @@ FAMILY = re.compile(r'[^A-Za-z0-9 ._()-]')
 PLATFORM_ROOTS = {'github.com', 'githubusercontent.com', 'google.com', 'googleapis.com', 'firebaseio.com', 'firebaseapp.com', 'web.app',
                   'appspot.com', 'cloudfront.net', 'amazonaws.com', 'azurewebsites.net', 'discord.com', 'discordapp.com', 'telegram.org',
                   't.me', 'duckdns.org', 'ngrok.io', 'ngrok-free.app', 'pages.dev', 'workers.dev', 'vercel.app', 'netlify.app', 'herokuapp.com'}
+# EXACTLY the phone's rule (UpdateRules.publicIp): one address the phone refuses would make it refuse the whole file.
+NOT_PUBLIC4 = [ipaddress.ip_network(n) for n in ('0.0.0.0/8', '10.0.0.0/8', '127.0.0.0/8', '224.0.0.0/3', '100.64.0.0/10', '169.254.0.0/16',
+               '172.16.0.0/12', '192.168.0.0/16', '192.0.0.0/24', '192.0.2.0/24', '198.18.0.0/15', '198.51.100.0/24', '203.0.113.0/24')]
+NOT_PUBLIC6 = [ipaddress.ip_network(n) for n in ('2001:db8::/32', '2001::/32', '2002::/16')]
+def public_ip(text):
+    try: a = ipaddress.ip_address(text)
+    except ValueError: return None
+    if a.version == 4: return str(a) if not any(a in n for n in NOT_PUBLIC4) else None
+    return str(a) if a in ipaddress.ip_network('2000::/3') and not any(a in n for n in NOT_PUBLIC6) else None
+
 def keep_list(state_file, fresh, days, limit, header):
     """Merge today's (key, family) pairs into a dated state file and return 'key,family' lines from the last [days]."""
     st = json.load(open(state_file)) if os.path.exists(state_file) else {}
@@ -104,9 +114,8 @@ if os.environ.get('ABUSECH_KEY'):
             continue                                                   # Android malware control servers only, confident ones
         ioc = str(i.get('ioc', '')).lower()
         if i.get('ioc_type') == 'ip:port':                             # reached by address: the phone routes it into its VPN
-            try: a = ipaddress.ip_address(ioc.rsplit(':', 1)[0])
-            except ValueError: continue
-            if a.version == 4 and a.is_global: c2ip.append((str(a), i.get('malware_printable') or i['malware']))
+            a = public_ip(ioc.rsplit(':', 1)[0].strip('[]'))
+            if a: c2ip.append((a, i.get('malware_printable') or i['malware']))
             continue
         host = ioc.split('://', 1)[-1].split('/', 1)[0].split(':', 1)[0] if i.get('ioc_type') == 'url' else ioc if i.get('ioc_type') == 'domain' else ''
         if host and SITE.match(host) and host not in PLATFORM_ROOTS: c2.append((host, i.get('malware_printable') or i['malware']))
