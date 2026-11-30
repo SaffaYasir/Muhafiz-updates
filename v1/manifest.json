@@ -1,0 +1,15 @@
+{
+ "files": {
+  "bank_catalog.json": {
+   "sha256": "477d6c8b1ec3241d4e7408a5c8447a9addab8d82ae5cc1a0fe4c341846922417",
+   "size": 30976
+  },
+  "phishing_recent.txt": {
+   "sha256": "150dc65a4432a9955377b9d68dbbf25ab5599e44220e8a7b483b2b6ebaec58aa",
+   "size": 8256
+  }
+ },
+ "format": 1,
+ "published": "2026-11-30T14:01:46Z",
+ "sequence": 1796047306
+}
