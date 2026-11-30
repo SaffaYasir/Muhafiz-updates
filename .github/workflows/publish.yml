@@ -1,0 +1,35 @@
+name: publish-updates
+
+on:
+  schedule:
+    - cron: '41 2,14 * * *'   # twice a day (07:41 and 19:41 Pakistan time)
+  workflow_dispatch:          # run by hand from the Actions tab
+  push:
+    paths: ['base/**']        # a new bank catalogue is signed straight away
+
+permissions:
+  contents: write             # saves v1/ and state/ back to this repo
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: pip install -q requests tldextract cryptography
+      - name: Build and sign
+        run: python build.py
+        env:
+          UPDATE_SIGNING_KEY: ${{ secrets.UPDATE_SIGNING_KEY }}
+          ABUSECH_KEY: ${{ secrets.ABUSECH_KEY }}
+      - name: Save to repo
+        run: |
+          git config user.name "muhafiz-update-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add v1 state
+          git diff --cached --quiet || git commit -m "lists $(date -u +%F_%H%M)"
+          git push
