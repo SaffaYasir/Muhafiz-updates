@@ -46,8 +46,8 @@ def fetch(name, url, headers=None):
 
 
 urls = fetch('OpenPhish community feed', 'https://openphish.com/feed.txt')
-if os.environ.get('ABUSECH_KEY'):                                   # URLhaus: malware download links still online
-    urls += fetch('URLhaus online', 'https://urlhaus.abuse.ch/downloads/text_online/', {'Auth-Key': os.environ['ABUSECH_KEY']})
+if os.environ.get('ABUSECH_KEY'):                                   # URLhaus: malware download links added in the last 30 days
+    urls += fetch('URLhaus recent', 'https://urlhaus.abuse.ch/downloads/text_recent/', {'Auth-Key': os.environ['ABUSECH_KEY']})
 
 seen = json.load(open(STATE)) if os.path.exists(STATE) else {}
 for s in filter(None, map(site_of, urls)):
@@ -59,7 +59,7 @@ json.dump(dict(sorted(seen.items())), open(STATE, 'w'), indent=0)
 
 files = {
     'phishing_recent.txt': ('# Muhafiz: sites reported in the last %d days. Sources: OpenPhish community feed (openphish.com)%s.\n'
-                            % (KEEP_DAYS, ', URLhaus (abuse.ch)' if os.environ.get('ABUSECH_KEY') else '')
+                            % (KEEP_DAYS, ', URLhaus recent (abuse.ch)' if os.environ.get('ABUSECH_KEY') else '')
                             + '\n'.join(sorted(keep)) + '\n').encode(),
 }
 if os.path.exists('base/bank_catalog.json'):                     # optional: without it the phones keep their built-in catalogue
@@ -78,7 +78,14 @@ for n, b in files.items():
     open(f'{OUT}/{n}', 'wb').write(b)
 manifest = json.dumps({'format': 1, 'sequence': int(NOW.timestamp()), 'published': NOW.strftime('%Y-%m-%dT%H:%M:%SZ'),
                        'files': entries}, indent=1, sort_keys=True).encode()
-key = serialization.load_pem_private_key(os.environ['UPDATE_SIGNING_KEY'].encode(), password=None)
+def signing_key(text):
+    """The PEM from make_update_key.py. Pasting into a GitHub secret often loses the line breaks: the body is rebuilt."""
+    m = re.search(r'-----BEGIN ([A-Z ]+)-----(.*?)-----END \1-----', text, re.S)
+    assert m, 'UPDATE_SIGNING_KEY must be the whole muhafiz_update_key.pem, with its BEGIN and END lines'
+    body = re.sub(r'\s+', '', m.group(2))
+    pem = f'-----BEGIN {m.group(1)}-----\n' + '\n'.join(body[i:i + 64] for i in range(0, len(body), 64)) + f'\n-----END {m.group(1)}-----\n'
+    return serialization.load_pem_private_key(pem.encode(), password=None)
+key = signing_key(os.environ['UPDATE_SIGNING_KEY'])
 assert isinstance(key, ec.EllipticCurvePrivateKey) and key.curve.name == 'secp256r1', 'UPDATE_SIGNING_KEY must be a P-256 key'
 open(f'{OUT}/manifest.json', 'wb').write(manifest)
 open(f'{OUT}/manifest.sig', 'w').write(base64.b64encode(key.sign(manifest, ec.ECDSA(hashes.SHA256()))).decode() + '\n')
