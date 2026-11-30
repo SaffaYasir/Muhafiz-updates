@@ -3,6 +3,8 @@
 Builds v1/ for the phone and signs it:
   v1/phishing_recent.txt  sites reported in the last KEEP_DAYS days (adds to the blocklist built into the app)
   v1/bank_catalog.json    copied from base/bank_catalog.json (the file cell B3 makes; you commit it there)
+  v1/malware_c2_domains.txt   control servers of ANDROID malware (ThreatFox, last 90 days): "domain,family"   } need the
+  v1/malware_apk_sha256.txt   SHA-256 of reported Android malware APKs (MalwareBazaar, last 365 days): "hash,family" } ABUSECH_KEY secret
   v1/manifest.json        sequence number, time, and SHA-256 + size of each file
   v1/manifest.sig         ECDSA P-256 / SHA-256 signature of manifest.json (key: secret UPDATE_SIGNING_KEY)
 Nothing is re-signed when no file changed, so the phone only downloads real changes.
@@ -68,6 +70,47 @@ if os.path.exists('base/bank_catalog.json'):                     # optional: wit
     files['bank_catalog.json'] = catalog
 else:
     print('base/bank_catalog.json not in the repo: only the site list is published')
+
+# ---------------- known Android malware (abuse.ch, needs ABUSECH_KEY) ----------------
+FAMILY = re.compile(r'[^A-Za-z0-9 ._()-]')
+# A control-server entry that IS one of these shared platforms would block everyone's apps: only exact customer hosts count.
+PLATFORM_ROOTS = {'github.com', 'githubusercontent.com', 'google.com', 'googleapis.com', 'firebaseio.com', 'firebaseapp.com', 'web.app',
+                  'appspot.com', 'cloudfront.net', 'amazonaws.com', 'azurewebsites.net', 'discord.com', 'discordapp.com', 'telegram.org',
+                  't.me', 'duckdns.org', 'ngrok.io', 'ngrok-free.app', 'pages.dev', 'workers.dev', 'vercel.app', 'netlify.app', 'herokuapp.com'}
+def keep_list(state_file, fresh, days, limit, header):
+    """Merge today's (key, family) pairs into a dated state file and return 'key,family' lines from the last [days]."""
+    st = json.load(open(state_file)) if os.path.exists(state_file) else {}
+    for k, fam in fresh: st.setdefault(k, [TODAY, FAMILY.sub('', fam or '')[:60]])
+    cut = (NOW.date() - dt.timedelta(days=days)).isoformat()
+    st = {k: v for k, v in st.items() if v[0] >= cut}
+    json.dump(dict(sorted(st.items())), open(state_file, 'w'), indent=0)
+    keep = sorted(st, key=lambda k: st[k][0], reverse=True)[:limit]
+    return (f'# Muhafiz: {header}\n' + ''.join(f'{k},{st[k][1]}\n' for k in sorted(keep))).encode()
+
+def abusech(name, url, **kw):
+    try:
+        r = requests.post(url, headers={**UA, 'Auth-Key': os.environ['ABUSECH_KEY']}, timeout=120, **kw); r.raise_for_status()
+        j = r.json()
+        if j.get('query_status') not in ('ok', None): print(f'{name}: {j.get("query_status")}'); return []
+        print(f'{name}: {len(j.get("data") or [])} records'); return j.get('data') or []
+    except Exception as e:
+        print(f'{name}: not available ({type(e).__name__})'); return []
+
+if os.environ.get('ABUSECH_KEY'):
+    c2 = []
+    for i in abusech('ThreatFox (7 days)', 'https://threatfox-api.abuse.ch/api/v1/', json={'query': 'get_iocs', 'days': 7}):
+        if not str(i.get('malware', '')).startswith('apk.') or i.get('threat_type') != 'botnet_cc' or int(i.get('confidence_level') or 0) < 75:
+            continue                                                   # Android malware control servers only, confident ones
+        ioc = str(i.get('ioc', '')).lower()
+        host = ioc.split('://', 1)[-1].split('/', 1)[0].split(':', 1)[0] if i.get('ioc_type') == 'url' else ioc if i.get('ioc_type') == 'domain' else ''
+        if host and SITE.match(host) and host not in PLATFORM_ROOTS: c2.append((host, i.get('malware_printable') or i['malware']))
+    files['malware_c2_domains.txt'] = keep_list('state/c2_first_seen.json', c2, 90, 100_000,
+                                                  'control servers of Android malware, last 90 days. Source: ThreatFox (abuse.ch)')
+    apks = [(str(d['sha256_hash']).lower(), d.get('signature')) for d in
+            abusech('MalwareBazaar APKs', 'https://mb-api.abuse.ch/api/v1/', data={'query': 'get_file_type', 'file_type': 'apk', 'limit': 1000})
+            if d.get('signature') and re.fullmatch(r'[0-9a-fA-F]{64}', str(d.get('sha256_hash', '')))]   # only samples named as a family
+    files['malware_apk_sha256.txt'] = keep_list('state/apk_first_seen.json', apks, 365, 200_000,
+                                                  'SHA-256 of reported Android malware APKs, last 365 days. Source: MalwareBazaar (abuse.ch)')
 
 entries = {n: {'sha256': hashlib.sha256(b).hexdigest(), 'size': len(b)} for n, b in files.items()}
 old = json.load(open(f'{OUT}/manifest.json')) if os.path.exists(f'{OUT}/manifest.json') else {}
