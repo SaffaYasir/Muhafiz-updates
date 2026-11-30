@@ -41,7 +41,8 @@ def fetch(name, url, headers=None):
         urls = [u.strip() for u in r.text.splitlines() if u.strip() and not u.startswith('#')]
         print(f'{name}: {len(urls)} URLs'); return urls
     except Exception as e:                                          # one source down must not stop the others
-        print(f'{name}: not available ({type(e).__name__})'); return []
+        code = getattr(getattr(e, 'response', None), 'status_code', '')
+        print(f'{name}: not available ({type(e).__name__} {code})'.rstrip()); return []
 
 
 urls = fetch('OpenPhish community feed', 'https://openphish.com/feed.txt')
@@ -61,9 +62,12 @@ files = {
                             % (KEEP_DAYS, ', URLhaus (abuse.ch)' if os.environ.get('ABUSECH_KEY') else '')
                             + '\n'.join(sorted(keep)) + '\n').encode(),
 }
-catalog = open('base/bank_catalog.json', 'rb').read()
-assert json.loads(catalog)['banks'], 'base/bank_catalog.json has no banks'
-files['bank_catalog.json'] = catalog
+if os.path.exists('base/bank_catalog.json'):                     # optional: without it the phones keep their built-in catalogue
+    catalog = open('base/bank_catalog.json', 'rb').read()
+    assert json.loads(catalog)['banks'], 'base/bank_catalog.json has no banks'
+    files['bank_catalog.json'] = catalog
+else:
+    print('base/bank_catalog.json not in the repo: only the site list is published')
 
 entries = {n: {'sha256': hashlib.sha256(b).hexdigest(), 'size': len(b)} for n, b in files.items()}
 old = json.load(open(f'{OUT}/manifest.json')) if os.path.exists(f'{OUT}/manifest.json') else {}
@@ -78,4 +82,4 @@ key = serialization.load_pem_private_key(os.environ['UPDATE_SIGNING_KEY'].encode
 assert isinstance(key, ec.EllipticCurvePrivateKey) and key.curve.name == 'secp256r1', 'UPDATE_SIGNING_KEY must be a P-256 key'
 open(f'{OUT}/manifest.json', 'wb').write(manifest)
 open(f'{OUT}/manifest.sig', 'w').write(base64.b64encode(key.sign(manifest, ec.ECDSA(hashes.SHA256()))).decode() + '\n')
-print(f'signed: {len(keep)} recent sites, bank catalogue {len(catalog):,} bytes, sequence {int(NOW.timestamp())}')
+print(f'signed: {len(keep)} recent sites, files {sorted(files)}, sequence {int(NOW.timestamp())}')
