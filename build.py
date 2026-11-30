@@ -5,6 +5,7 @@ Builds v1/ for the phone and signs it:
   v1/bank_catalog.json    copied from base/bank_catalog.json (the file cell B3 makes; you commit it there)
   v1/malware_c2_domains.txt   control servers of ANDROID malware (ThreatFox, last 90 days): "domain,family"   } need the
   v1/malware_apk_sha256.txt   SHA-256 of reported Android malware APKs (MalwareBazaar, last 365 days): "hash,family" } ABUSECH_KEY secret
+  v1/malware_c2_ips.txt   control servers of Android malware reached by IPv4 address (ThreatFox ip:port, last 30 days): "ip,family"
   v1/manifest.json        sequence number, time, and SHA-256 + size of each file
   v1/manifest.sig         ECDSA P-256 / SHA-256 signature of manifest.json (key: secret UPDATE_SIGNING_KEY)
 Nothing is re-signed when no file changed, so the phone only downloads real changes.
@@ -97,15 +98,23 @@ def abusech(name, url, **kw):
         print(f'{name}: not available ({type(e).__name__})'); return []
 
 if os.environ.get('ABUSECH_KEY'):
-    c2 = []
+    c2, c2ip = [], []
     for i in abusech('ThreatFox (7 days)', 'https://threatfox-api.abuse.ch/api/v1/', json={'query': 'get_iocs', 'days': 7}):
         if not str(i.get('malware', '')).startswith('apk.') or i.get('threat_type') != 'botnet_cc' or int(i.get('confidence_level') or 0) < 75:
             continue                                                   # Android malware control servers only, confident ones
         ioc = str(i.get('ioc', '')).lower()
+        if i.get('ioc_type') == 'ip:port':                             # reached by address: the phone routes it into its VPN
+            try: a = ipaddress.ip_address(ioc.rsplit(':', 1)[0])
+            except ValueError: continue
+            if a.version == 4 and a.is_global: c2ip.append((str(a), i.get('malware_printable') or i['malware']))
+            continue
         host = ioc.split('://', 1)[-1].split('/', 1)[0].split(':', 1)[0] if i.get('ioc_type') == 'url' else ioc if i.get('ioc_type') == 'domain' else ''
         if host and SITE.match(host) and host not in PLATFORM_ROOTS: c2.append((host, i.get('malware_printable') or i['malware']))
     files['malware_c2_domains.txt'] = keep_list('state/c2_first_seen.json', c2, 90, 100_000,
                                                   'control servers of Android malware, last 90 days. Source: ThreatFox (abuse.ch)')
+    # Addresses are kept only 30 days (servers move and addresses are reused); at most 5,000, each is one VPN route on the phone.
+    files['malware_c2_ips.txt'] = keep_list('state/c2ip_first_seen.json', c2ip, 30, 5_000,
+                                              'control-server addresses of Android malware, last 30 days. Source: ThreatFox (abuse.ch)')
     apks = [(str(d['sha256_hash']).lower(), d.get('signature')) for d in
             abusech('MalwareBazaar APKs', 'https://mb-api.abuse.ch/api/v1/', data={'query': 'get_file_type', 'file_type': 'apk', 'limit': 1000})
             if d.get('signature') and re.fullmatch(r'[0-9a-fA-F]{64}', str(d.get('sha256_hash', '')))]   # only samples named as a family
