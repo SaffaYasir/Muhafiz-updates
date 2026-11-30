@@ -1,0 +1,1032 @@
+{
+ "note": "Pakistani banks and wallets (scope 6.4). Banks: State Bank of Pakistan list (cell B1). official_apps: found by cell B2 - the app's Google Play developer email or website is on the bank's SBP-listed website domain, or the app is published by that same developer account; \"small\" = under 10,000 installs (not marked Verified). An app may also carry \"sha256\" fingerprints (then the signature must match). Keywords find apps that use a bank's name. Nothing here is typed from memory.",
+ "made_on": "2026-11-29",
+ "banks": [
+  {
+   "name": "First Women Bank",
+   "site": "fwbl.com.pk",
+   "keywords": [
+    "first women bank",
+    "fwbl"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "National Bank of Pakistan",
+   "site": "nbp.com.pk",
+   "keywords": [
+    "nbp",
+    "national bank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.paysys.nbpdigital",
+     "source": "B2 2026-11-29: Play developer 'National Bank of Pakistan' (email+website), 5,000,000+ installs, \"NBP Digital\""
+    }
+   ]
+  },
+  {
+   "name": "Sindh Bank",
+   "site": "sindhbank.com.pk",
+   "keywords": [
+    "sindh bank",
+    "sindhbank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.avanza.sindhbanklimited",
+     "source": "B2 2026-11-29: Play developer 'Sindh Bank' (website), 100,000+ installs, \"Sindh Bank Limited\""
+    }
+   ]
+  },
+  {
+   "name": "The Bank of Khyber",
+   "site": "bok.com.pk",
+   "keywords": [
+    "bank of khyber"
+   ],
+   "official_apps": [
+    {
+     "package": "com.temenos.bok",
+     "source": "B2 2026-11-29: Play developer 'Bank of Khyber' (email+website), 500,000+ installs, \"BOK Digital\""
+    }
+   ]
+  },
+  {
+   "name": "Bank of Punjab",
+   "site": "bop.com.pk",
+   "keywords": [
+    "bank of punjab",
+    "digibop"
+   ],
+   "official_apps": [
+    {
+     "package": "com.autosoft.POEGAPP",
+     "source": "B2 2026-11-29: Play developer 'BOP Admin' (email+website), 10,000+ installs, \"HRMS\""
+    },
+    {
+     "package": "com.bop.farmermerchants",
+     "source": "B2 2026-11-29: Play developer 'BOP Admin' (same_developer), 10,000+ installs, \"BOP Zarkhez-Epay\""
+    },
+    {
+     "package": "com.bopdigital.mobile",
+     "source": "B2 2026-11-29: Play developer 'BOP Admin' (email), 500,000+ installs, \"digiBOP Beta\""
+    }
+   ]
+  },
+  {
+   "name": "The Punjab Provincial Cooperative Bank",
+   "site": "ppcbl.com.pk",
+   "keywords": [
+    "punjab provincial cooperative bank",
+    "ppcbl"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Zarai Taraqiati Bank",
+   "site": "ztbl.com.pk",
+   "keywords": [
+    "zarai taraqiati bank",
+    "ztbl"
+   ],
+   "official_apps": [
+    {
+     "package": "com.ztbl.android",
+     "source": "B2 2026-11-29: Play developer 'ZTBL Mobile App' (email+bank_homepage), 10,000+ installs, \"ZTBL Digital App\""
+    }
+   ]
+  },
+  {
+   "name": "Al-Baraka Bank",
+   "site": "albaraka.com.pk",
+   "keywords": [
+    "al baraka bank",
+    "albaraka"
+   ],
+   "official_apps": [
+    {
+     "package": "com.albaraka.pk.digitalapp",
+     "source": "B2 2026-11-29: Play developer 'AL BARAKA BANK PAKISTAN LIMITED' (email+website), 5,000+ installs, \"Al Baraka Pakistan Digital\"",
+     "small": true
+    },
+    {
+     "package": "com.matechco.al_baraka",
+     "source": "B2 2026-11-29: Play developer 'AL BARAKA BANK PAKISTAN LIMITED' (email+website), 100+ installs, \"Al Baraka Trade Gateway\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Allied Bank",
+   "site": "abl.com",
+   "keywords": [
+    "allied bank",
+    "abl",
+    "myabl"
+   ],
+   "official_apps": [
+    {
+     "package": "com.alliedbank",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email+website), 10,000+ installs, \"ABL HR Connect\""
+    },
+    {
+     "package": "com.alliedbank.corporatebanking",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email), 100,000+ installs, \"myABL Business\""
+    },
+    {
+     "package": "com.finja.abl.wallet",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email), 500,000+ installs, \"myABL Wallet\""
+    },
+    {
+     "package": "com.ofss.digx.mobile.android.allied",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email+website+bank_homepage), 5,000,000+ installs, \"myABL\""
+    },
+    {
+     "package": "com.ofss.zigbank.authenticator",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email), 100,000+ installs, \"myABL Verify\""
+    },
+    {
+     "package": "com.abl.digitalbanking",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (website), 1,000+ installs, \"myABL 2.0\"",
+     "small": true
+    },
+    {
+     "package": "com.allied.leadgen",
+     "source": "B2 2026-11-29: Play developer 'Allied Bank Limited' (email), 5,000+ installs, \"ABL LeadMate\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Askari Bank",
+   "site": "askaribank.com.pk",
+   "keywords": [
+    "askari"
+   ],
+   "official_apps": [
+    {
+     "package": "com.askari",
+     "source": "B2 2026-11-29: Play developer 'ASKARI BANK LIMITED' (email+website), 1,000,000+ installs, \"Askari Mobile App\""
+    },
+    {
+     "package": "com.askari.smart.society",
+     "source": "B2 2026-11-29: Play developer 'ASKARI BANK LIMITED' (email+website), 10,000+ installs, \"Smart Society - Smarter Life\""
+    },
+    {
+     "package": "com.ws.AskariAccountOpeningMobileApp",
+     "source": "B2 2026-11-29: Play developer 'ASKARI BANK LIMITED' (email), 500,000+ installs, \"Askari Digital Acc Opening App\""
+    }
+   ]
+  },
+  {
+   "name": "Bank Alfalah",
+   "site": "bankalfalah.com",
+   "keywords": [
+    "alfalah"
+   ],
+   "official_apps": [
+    {
+     "package": "com.bankalfalah.alfabusiness",
+     "source": "B2 2026-11-29: Play developer 'Bank Alfalah Limited' (website), 100,000+ installs, \"Alfa Business Merchant App\""
+    },
+    {
+     "package": "com.bankalfalah.alfapay",
+     "source": "B2 2026-11-29: Play developer 'Bank Alfalah Limited' (website), 100,000+ installs, \"AlfaPay Agent App\""
+    },
+    {
+     "package": "com.base.alfamall",
+     "source": "B2 2026-11-29: Play developer 'Bank Alfalah Limited' (email), 50,000+ installs, \"AlfaMall By Bank Alfalah\""
+    },
+    {
+     "package": "com.base.bankalfalah",
+     "source": "B2 2026-11-29: Play developer 'Bank Alfalah Limited' (website+bank_homepage), 5,000,000+ installs, \"Alfa by Bank Alfalah\""
+    },
+    {
+     "package": "com.ofss.digx.mobile.obdx.bafl.uat",
+     "source": "B2 2026-11-29: Play developer 'Bank Alfalah Limited.' (website), 10,000+ installs, \"Bank Alfalah Transact\""
+    }
+   ]
+  },
+  {
+   "name": "Bank Al Habib",
+   "site": "bankalhabib.com",
+   "keywords": [
+    "bank al habib",
+    "bahl"
+   ],
+   "official_apps": [
+    {
+     "package": "com.alhabib.digitalapp",
+     "source": "B2 2026-11-29: Play developer 'Bank AL Habib' (email+website+bank_homepage), 1,000,000+ installs, \"AL Habib Digital\""
+    },
+    {
+     "package": "com.alhabib.gemmobileapp",
+     "source": "B2 2026-11-29: Play developer 'Bank AL Habib' (email+website), 10,000+ installs, \"GEM BAHL-GATEWAY TO EQUITY MKT\""
+    },
+    {
+     "package": "com.bahl.biometric",
+     "source": "B2 2026-11-29: Play developer 'Bank AL Habib' (email+website), 500,000+ installs, \"AL Habib Biometric App\""
+    },
+    {
+     "package": "com.ofss.digx.mobile.obdx.bahl",
+     "source": "B2 2026-11-29: Play developer 'Bank AL Habib' (email+website+bank_homepage), 1,000,000+ installs, \"AL Habib Mobile\""
+    }
+   ]
+  },
+  {
+   "name": "BankIslami",
+   "site": "bankislami.com.pk",
+   "keywords": [
+    "bankislami",
+    "bank islami"
+   ],
+   "official_apps": [
+    {
+     "package": "com.bankislami.touchlessbiometric",
+     "source": "B2 2026-11-29: Play developer 'BankIslami Pakistan Limited' (email+website), 100,000+ installs, \"BankIslami Touchless Bio App\""
+    },
+    {
+     "package": "com.bi.digitalbanking",
+     "source": "B2 2026-11-29: Play developer 'BankIslami Pakistan Limited' (website), 500,000+ installs, \"BankIslami\""
+    },
+    {
+     "package": "com.wallet.bankislami",
+     "source": "B2 2026-11-29: Play developer 'BankIslami Pakistan Limited' (same_developer), 500,000+ installs, \"aik\""
+    },
+    {
+     "package": "com.warmbytes.bipl.aik.kuikpay",
+     "source": "B2 2026-11-29: Play developer 'BankIslami Pakistan Limited' (same_developer), 10,000+ installs, \"aik Tijarat\""
+    }
+   ]
+  },
+  {
+   "name": "Dubai Islamic Bank",
+   "site": "dibpak.com",
+   "keywords": [
+    "dubai islamic",
+    "dib"
+   ],
+   "official_apps": [
+    {
+     "package": "com.avanza.ambitwizdib",
+     "source": "B2 2026-11-29: Play developer 'Dubai Islamic Bank Pakistan' (email+website), 500,000+ installs, \"DIB Pakistan\""
+    },
+    {
+     "package": "com.codebase.dib",
+     "source": "B2 2026-11-29: Play developer 'Dubai Islamic Bank Pakistan' (email+website), 50,000+ installs, \"DIB Digital Account\""
+    },
+    {
+     "package": "com.dibpak.biometrics",
+     "source": "B2 2026-11-29: Play developer 'Dubai Islamic Bank Pakistan' (website), 1,000+ installs, \"DIBPL BIO-METRICS\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Faysal Bank",
+   "site": "faysalbank.com",
+   "keywords": [
+    "faysal"
+   ],
+   "official_apps": [
+    {
+     "package": "com.avanza.ambitwizfbl",
+     "source": "B2 2026-11-29: Play developer 'Faysal Bank Limited' (email+website), 1,000,000+ installs, \"Faysal DigiBank\""
+    },
+    {
+     "package": "com.faysalbank.digionboard",
+     "source": "B2 2026-11-29: Play developer 'Faysal Bank Limited' (email), 100,000+ installs, \"Faysal Burraq\""
+    },
+    {
+     "package": "com.fbl.connect360",
+     "source": "B2 2026-11-29: Play developer 'Faysal Bank Limited' (email), 10,000+ installs, \"Connect360\""
+    }
+   ]
+  },
+  {
+   "name": "HBL",
+   "site": "hbl.com",
+   "keywords": [
+    "hbl",
+    "habib bank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.hbl.agentapp",
+     "source": "B2 2026-11-29: Play developer 'HBL' (email+website), 500,000+ installs, \"Agent - Konnect\""
+    },
+    {
+     "package": "com.hbl.android.hblmobilebanking",
+     "source": "B2 2026-11-29: Play developer 'HBL' (email+website), 10,000,000+ installs, \"HBL Mobile\""
+    },
+    {
+     "package": "com.hblmobileinternational",
+     "source": "B2 2026-11-29: Play developer 'HBL' (website), 100,000+ installs, \"HBL Mobile (UAE)\""
+    },
+    {
+     "package": "com.hblmobileinternational.bahrain",
+     "source": "B2 2026-11-29: Play developer 'HBL' (same_developer), 10,000+ installs, \"HBL Mobile (BAHRAIN)\""
+    },
+    {
+     "package": "com.crpl.addcore22r",
+     "source": "B2 2026-11-29: Play developer 'HBL' (same_developer), 1,000+ installs, \"HBL Pay Business Banking\"",
+     "small": true
+    },
+    {
+     "package": "com.hblmobileinternational.bangladesh",
+     "source": "B2 2026-11-29: Play developer 'HBL' (same_developer), 5,000+ installs, \"HBL Mobile (BANGLADESH)\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Habib Metro",
+   "site": "habibmetro.com",
+   "keywords": [
+    "habibmetro",
+    "habib metro"
+   ],
+   "official_apps": [
+    {
+     "package": "com.avanza.ambitwizhmb",
+     "source": "B2 2026-11-29: Play developer 'Habib Metropolitan Bank Ltd' (website), 1,000,000+ installs, \"HABIBMETRO Insta Mobile App\""
+    }
+   ]
+  },
+  {
+   "name": "JS Bank",
+   "site": "jsbl.com",
+   "keywords": [
+    "js bank",
+    "jsbl",
+    "zindigi"
+   ],
+   "official_apps": [
+    {
+     "package": "com.JSBL.bank",
+     "source": "B2 2026-11-29: Play developer 'JS Bank Limited' (email+website+bank_homepage), 1,000,000+ installs, \"JS Mobile\""
+    },
+    {
+     "package": "com.aion.jsbankbh",
+     "source": "B2 2026-11-29: Play developer 'JS Bank Limited' (email+website), 10,000+ installs, \"JS Bahrain\""
+    },
+    {
+     "package": "com.jsbl.bvs",
+     "source": "B2 2026-11-29: Play developer 'JS Bank Limited' (website), 100,000+ installs, \"JS BVS\""
+    },
+    {
+     "package": "com.wallet.zindigi",
+     "source": "B2 2026-11-29: Play developer 'JS Bank Limited' (same_developer), 10,000,000+ installs, \"Zindigi - All in One Finance\""
+    }
+   ]
+  },
+  {
+   "name": "MCB Bank",
+   "site": "mcb.com.pk",
+   "keywords": [
+    "mcb"
+   ],
+   "official_apps": [
+    {
+     "package": "com.mcb.mcblive",
+     "source": "B2 2026-11-29: Play developer 'MCB Bank Ltd.' (email+website), 1,000,000+ installs, \"MCB Live\""
+    }
+   ]
+  },
+  {
+   "name": "MCB Islamic Bank",
+   "site": "mcbislamicbank.com",
+   "keywords": [
+    "mcb islamic bank",
+    "mcbislamicbank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.mcbislamicbank.bvs",
+     "source": "B2 2026-11-29: Play developer 'MCB Islamic Bank Ltd.' (email+website), 50,000+ installs, \"MCB Islamic Biometric App\""
+    },
+    {
+     "package": "com.mcbislamicbank.digital",
+     "source": "B2 2026-11-29: Play developer 'MCB Islamic Bank Ltd.' (email+website), 100,000+ installs, \"Subuk by MCB Islamic\""
+    },
+    {
+     "package": "com.mcbislamicbank.mobileapp",
+     "source": "B2 2026-11-29: Play developer 'MCB Islamic Bank Ltd.' (email+website+bank_homepage), 1,000,000+ installs, \"MCB Islamic Mobile Banking\""
+    }
+   ]
+  },
+  {
+   "name": "Meezan Bank",
+   "site": "meezanbank.com",
+   "keywords": [
+    "meezan"
+   ],
+   "official_apps": [
+    {
+     "package": "com.appmeezan",
+     "source": "B2 2026-11-29: Play developer 'Meezan Bank Limited' (website), 10,000+ installs, \"Meezan Tijarah App\""
+    },
+    {
+     "package": "com.roshandigital",
+     "source": "B2 2026-11-29: Play developer 'Meezan Bank Limited' (email+website), 1,000,000+ installs, \"Meezan Digital Account Opening\""
+    },
+    {
+     "package": "invo8.meezan.mb",
+     "source": "B2 2026-11-29: Play developer 'Meezan Bank Limited' (email+website), 10,000,000+ installs, \"Meezan Mobile App\""
+    }
+   ]
+  },
+  {
+   "name": "Samba bank",
+   "site": "samba.com.pk",
+   "keywords": [
+    "samba bank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.mobile.samba",
+     "source": "B2 2026-11-29: Play developer 'SAMBA BANK LIMITED, PAKISTAN' (email+website), 10,000+ installs, \"Samba Mobile Banking\""
+    },
+    {
+     "package": "com.bvs.samba",
+     "source": "B2 2026-11-29: Play developer 'SAMBA BANK LIMITED, PAKISTAN' (website), 1,000+ installs, \"Samba BVS\"",
+     "small": true
+    },
+    {
+     "package": "com.samba.cdo",
+     "source": "B2 2026-11-29: Play developer 'SAMBA BANK LIMITED, PAKISTAN' (website), 1,000+ installs, \"Samba Digital Onboarding\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Soneri Bank",
+   "site": "soneribank.com",
+   "keywords": [
+    "soneri"
+   ],
+   "official_apps": [
+    {
+     "package": "com.lms.sonerienable",
+     "source": "B2 2026-11-29: Play developer 'Soneri Bank Limited' (email+website), 10,000+ installs, \"Soneri Enable\""
+    },
+    {
+     "package": "com.p3.soneridigital",
+     "source": "B2 2026-11-29: Play developer 'Soneri Bank Limited' (email+website), 500,000+ installs, \"Soneri Digital\""
+    }
+   ]
+  },
+  {
+   "name": "Standard Chartered",
+   "site": "sc.com",
+   "keywords": [
+    "standard chartered"
+   ],
+   "official_apps": [
+    {
+     "package": "air.app.scb.breeze.android.main.in.prod",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 1,000,000+ installs, \"SC Mobile India\""
+    },
+    {
+     "package": "air.app.scb.breeze.android.main.sg.prod",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 500,000+ installs, \"SC Mobile Singapore\""
+    },
+    {
+     "package": "com.breezeghana.ui",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 500,000+ installs, \"SC Mobile Ghana\""
+    },
+    {
+     "package": "com.sc.breezeid.banking",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 100,000+ installs, \"SC Mobile Indonesia\""
+    },
+    {
+     "package": "com.sc.breezenigeria.banking",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 500,000+ installs, \"SC Mobile Nigeria\""
+    },
+    {
+     "package": "com.sc.mobilebanking.bd",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 500,000+ installs, \"SC Mobile Bangladesh\""
+    },
+    {
+     "package": "com.sc.mobilebanking.bh",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 50,000+ installs, \"SC Mobile Bahrain\""
+    },
+    {
+     "package": "com.sc.mobilebanking.np",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 100,000+ installs, \"SC Mobile Nepal\""
+    },
+    {
+     "package": "com.sc.mobilebanking.vn",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 100,000+ installs, \"SC Mobile Vietnam\""
+    },
+    {
+     "package": "com.sc.privatebank.pvm",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 10,000+ installs, \"SC Mobile Global Private Bank\""
+    },
+    {
+     "package": "com.sc.s2b.ng.mobile",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 100,000+ installs, \"Straight2Bank\""
+    },
+    {
+     "package": "com.scb.ae.bmw",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 100,000+ installs, \"SC Mobile Banking (UAE)\""
+    },
+    {
+     "package": "com.scb.breezebanking.bw",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 100,000+ installs, \"SC Mobile Botswana\""
+    },
+    {
+     "package": "com.scb.breezebanking.zm",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 500,000+ installs, \"SC Mobile Zambia\""
+    },
+    {
+     "package": "com.scb.pk.bmw",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email+website), 1,000,000+ installs, \"SC Mobile Pakistan\""
+    },
+    {
+     "package": "com.scb.poc.bmw",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 10,000+ installs, \"SC China\""
+    },
+    {
+     "package": "com.sc.breezeje.banking",
+     "source": "B2 2026-11-29: Play developer 'Standard Chartered Bank PLC' (email), 5,000+ installs, \"SC Mobile Jersey\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Bank Makramah",
+   "site": "bankmakramah.com",
+   "keywords": [
+    "bank makramah",
+    "bankmakramah"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "UBL",
+   "site": "ubl.com.pk",
+   "keywords": [
+    "ubl"
+   ],
+   "official_apps": [
+    {
+     "package": "app.com.brd",
+     "source": "B2 2026-11-29: Play developer 'United Bank Limited' (email), 10,000,000+ installs, \"UBL Digital - Safe Banking\""
+    },
+    {
+     "package": "com.ubldigital.qatar",
+     "source": "B2 2026-11-29: Play developer 'United Bank Limited' (email), 50,000+ installs, \"UBL Digital Qatar\""
+    },
+    {
+     "package": "com.ubldigital.uae",
+     "source": "B2 2026-11-29: Play developer 'United Bank Limited' (email), 100,000+ installs, \"UBL Digital UAE\""
+    }
+   ]
+  },
+  {
+   "name": "Easypaisa",
+   "site": "easypaisa.com.pk",
+   "keywords": [
+    "easypaisa",
+    "easy paisa"
+   ],
+   "official_apps": [
+    {
+     "package": "com.aksa.tmfb",
+     "source": "B2 2026-11-29: Play developer 'Easypaisa Bank Limited' (website), 500,000+ installs, \"eagent\""
+    },
+    {
+     "package": "pk.com.telenor.phoenix",
+     "source": "B2 2026-11-29: Play developer 'Easypaisa Bank Limited' (website), 100,000,000+ installs, \"easypaisa – a digital bank\""
+    }
+   ]
+  },
+  {
+   "name": "Mashreq Pakistan",
+   "site": "mashreq.com",
+   "keywords": [
+    "mashreq"
+   ],
+   "official_apps": [
+    {
+     "package": "com.MashreqTrade.ae",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email), 10,000+ installs, \"Mashreq Securities\""
+    },
+    {
+     "package": "com.mashreq.ae.biz",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email), 100,000+ installs, \"Mashreq Biz\""
+    },
+    {
+     "package": "com.mashreq.corporate",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email+website), 50,000+ installs, \"Mashreq NEO CORP\""
+    },
+    {
+     "package": "com.mashreq.dob",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email), 100,000+ installs, \"Mashreq Token Egypt\""
+    },
+    {
+     "package": "com.mashreq.pakistan",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email+website), 1,000,000+ installs, \"Mashreq Pakistan\""
+    },
+    {
+     "package": "com.mashreq.pk.biz",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email), 100,000+ installs, \"Mashreq Biz Pakistan\""
+    },
+    {
+     "package": "com.vipera.ts.starter.MashreqAE",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email+website), 1,000,000+ installs, \"Mashreq UAE - Digital Banking\""
+    },
+    {
+     "package": "com.vipera.ts.starter.MashreqEG",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email+website), 5,000,000+ installs, \"Mashreq Egypt بنك المشرق\""
+    },
+    {
+     "package": "com.mashreq.mashreqtraderpro",
+     "source": "B2 2026-11-29: Play developer 'Mashreq' (email), 1,000+ installs, \"Mashreq Trader Pro\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Raqami Islamic Digital Bank",
+   "site": "raqamidigital.com",
+   "keywords": [
+    "raqami islamic digital bank",
+    "raqamidigital",
+    "raqami"
+   ],
+   "official_apps": [
+    {
+     "package": "com.raqamidigital.cbt",
+     "source": "B2 2026-11-29: Play developer 'Raqami' (email+website+bank_homepage), 1,000,000+ installs, \"Raqami Islamic Digital Bank\""
+    }
+   ]
+  },
+  {
+   "name": "Bank of China",
+   "site": "bankofchina.com.pk",
+   "keywords": [
+    "bank of china",
+    "bankofchina"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Citi Bank Pakistan",
+   "site": "citibank.com.pk",
+   "keywords": [
+    "citi bank pakistan",
+    "citibank"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Deutsche Bank AG",
+   "site": "db.com",
+   "keywords": [
+    "deutsche bank ag"
+   ],
+   "official_apps": [
+    {
+     "package": "com.db.coo.secureauthenticator",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email+website), 1,000,000+ installs, \"DB Secure Authenticator\""
+    },
+    {
+     "package": "com.db.pbc.DBPay",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email), 100,000+ installs, \"DB Pay\""
+    },
+    {
+     "package": "com.db.pbc.mibanco",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email), 500,000+ installs, \"Deutsche Bank España\""
+    },
+    {
+     "package": "com.db.pbc.mybank.in",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email), 100,000+ installs, \"MyBank India - Deutsche Bank\""
+    },
+    {
+     "package": "com.db.pbc.phototan.db",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email), 1,000,000+ installs, \"Deutsche Bank photoTAN\""
+    },
+    {
+     "package": "com.db.eut.dbqrpay",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email+website), 1,000+ installs, \"DB QRPay\"",
+     "small": true
+    },
+    {
+     "package": "com.db.flow",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (email+website), 5,000+ installs, \"flow – Deutsche Bank\"",
+     "small": true
+    },
+    {
+     "package": "com.db.gip.dbgrad16",
+     "source": "B2 2026-11-29: Play developer 'Deutsche Bank AG' (same_developer), 5,000+ installs, \"DB Stay Connected\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "ICBC",
+   "site": "icbc-ltd.com",
+   "keywords": [
+    "icbc"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Apna Microfinance Bank",
+   "site": "apnabank.com.pk",
+   "keywords": [
+    "apna microfinance bank",
+    "apnabank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.apna.paisa.android",
+     "source": "B2 2026-11-29: Play developer 'Apna Microfinance Bank Ltd.' (email+website), 50,000+ installs, \"Apna Paisa\""
+    },
+    {
+     "package": "com.apnabank.bvs",
+     "source": "B2 2026-11-29: Play developer 'Apna Microfinance Bank Ltd.' (email+website), 1,000+ installs, \"Apna BVS\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "ABHI Microfinance Bank",
+   "site": "abhibank.com",
+   "keywords": [
+    "abhi microfinance bank",
+    "abhibank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.finja.simsim",
+     "source": "B2 2026-11-29: Play developer 'ABHI Microfinance Bank Limited' (email+website), 1,000,000+ installs, \"ABHI Bank\""
+    }
+   ]
+  },
+  {
+   "name": "ASA Microfinance Bank",
+   "site": "asa.com",
+   "keywords": [
+    "asa microfinance bank"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Halan Microfinance Bank",
+   "site": "halan.com.pk",
+   "keywords": [
+    "halan microfinance bank"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "HBL Microfinance Bank",
+   "site": "hblmfb.com",
+   "keywords": [
+    "hbl microfinance bank",
+    "hblmfb"
+   ],
+   "official_apps": [
+    {
+     "package": "com.firstfamilyemployapp",
+     "source": "B2 2026-11-29: Play developer 'HBL Microfinance Bank Ltd' (same_developer), 10,000+ installs, \"Family App\""
+    },
+    {
+     "package": "com.fmfb.firstwallet",
+     "source": "B2 2026-11-29: Play developer 'HBL Microfinance Bank Ltd' (email), 5,000,000+ installs, \"HBL Microfinance\""
+    },
+    {
+     "package": "com.hblmfb.bvs",
+     "source": "B2 2026-11-29: Play developer 'HBL Microfinance Bank Ltd' (same_developer), 100,000+ installs, \"HBL MfB BVS\""
+    },
+    {
+     "package": "com.fmfb.cms_lite_flutter",
+     "source": "B2 2026-11-29: Play developer 'HBL Microfinance Bank Ltd' (email), 5,000+ installs, \"HBL MfB CMS Lite\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Khushhalibank",
+   "site": "khushhalibank.com.pk",
+   "keywords": [
+    "khushhalibank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.kmbl.retail.production",
+     "source": "B2 2026-11-29: Play developer 'Khushhali Microfinance Bank Ltd.' (website+bank_homepage), 100,000+ installs, \"Khushhali Bank\""
+    }
+   ]
+  },
+  {
+   "name": "LOLC Microfinance Bank",
+   "site": "lolc.com.pk",
+   "keywords": [
+    "lolc microfinance bank"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Mobilink Microfinance Bank",
+   "site": "mobilinkbank.com",
+   "keywords": [
+    "mobilink microfinance bank",
+    "mobilinkbank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.mobilink.mobi_go",
+     "source": "B2 2026-11-29: Play developer 'Mobilink Microfinance Bank Limited' (same_developer), 10,000+ installs, \"People Connect\""
+    },
+    {
+     "package": "com.mobilinkbank",
+     "source": "B2 2026-11-29: Play developer 'Mobilink Microfinance Bank Limited' (email+website+bank_homepage), 1,000,000+ installs, \"DOST – Powered by MMBL\""
+    },
+    {
+     "package": "dostaffiliate.mobilink.com",
+     "source": "B2 2026-11-29: Play developer 'Mobilink Microfinance Bank Limited' (email+website), 5,000+ installs, \"DOST Partner\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "NRSP Microfinance Bank",
+   "site": "nrspbank.com",
+   "keywords": [
+    "nrsp microfinance bank",
+    "nrspbank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.avanza.ambitwiznrsp",
+     "source": "B2 2026-11-29: Play developer 'NRSP MFBL' (email+website), 100,000+ installs, \"NRSP Connect\""
+    },
+    {
+     "package": "pk.com.nrspbank.superapp",
+     "source": "B2 2026-11-29: Play developer 'NRSP MFBL' (email+website), 10,000+ installs, \"NRSP EasyCash\""
+    }
+   ]
+  },
+  {
+   "name": "Sindh Microfinance Bank",
+   "site": "sindhmfb.com",
+   "keywords": [
+    "sindh microfinance bank",
+    "sindhmfb"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "U Microfinance Bank",
+   "site": "ubank.com.pk",
+   "keywords": [
+    "u microfinance bank",
+    "ubank"
+   ],
+   "official_apps": [
+    {
+     "package": "com.ubank.consumerdigital",
+     "source": "B2 2026-11-29: Play developer 'U Microfinance Bank Limited' (email+website), 100,000+ installs, \"Ubank Digital\""
+    }
+   ]
+  },
+  {
+   "name": "House Building Finance",
+   "site": "hbfc.com.pk",
+   "keywords": [
+    "house building finance",
+    "hbfc"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Saudi Pak Industrial & Agricultural Investment",
+   "site": "saudipak.com",
+   "keywords": [
+    "saudi pak industrial agricultural investment",
+    "saudipak"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pak Kuwait Investment",
+   "site": "pkic.com",
+   "keywords": [
+    "pak kuwait investment"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pak Libya Holding",
+   "site": "paklibya.com.pk",
+   "keywords": [
+    "pak libya holding",
+    "paklibya"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pak Oman Investment",
+   "site": "pakoman.com",
+   "keywords": [
+    "pak oman investment",
+    "pakoman"
+   ],
+   "official_apps": [
+    {
+     "package": "com.ua.investorplus",
+     "source": "B2 2026-11-29: Play developer 'PakOman' (email+website), 10+ installs, \"Investor Plus\"",
+     "small": true
+    }
+   ]
+  },
+  {
+   "name": "Pak Brunei Investment",
+   "site": "pakbrunei.com.pk",
+   "keywords": [
+    "pak brunei investment",
+    "pakbrunei"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pair Investment",
+   "site": "pairinvestment.com",
+   "keywords": [
+    "pair investment",
+    "pairinvestment"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pak China Investment",
+   "site": "pakchinainvest.com",
+   "keywords": [
+    "pak china investment",
+    "pakchinainvest"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "Pakistan Mortgage Refinance",
+   "site": "pmrc.com.pk",
+   "keywords": [
+    "pakistan mortgage refinance"
+   ],
+   "official_apps": []
+  },
+  {
+   "name": "JazzCash",
+   "site": "jazzcash.com.pk",
+   "keywords": [
+    "jazzcash",
+    "jazz cash"
+   ],
+   "official_apps": [
+    {
+     "package": "com.ibm.jazzcashmerchant",
+     "source": "B2 2026-11-29: Play developer 'JazzCash' (email+website), 10,000,000+ installs, \"JazzCash Business\""
+    },
+    {
+     "package": "com.retailerapp.mobilink",
+     "source": "B2 2026-11-29: Play developer 'JazzCash' (same_developer), 1,000,000+ installs, \"JazzCash Retailer\""
+    },
+    {
+     "package": "com.techlogix.mobilinkcustomer",
+     "source": "B2 2026-11-29: Play developer 'JazzCash' (website), 100,000,000+ installs, \"JazzCash - Your Mobile Account\""
+    }
+   ]
+  },
+  {
+   "name": "SadaPay",
+   "site": "sadapay.pk",
+   "keywords": [
+    "sadapay"
+   ],
+   "official_apps": [
+    {
+     "package": "com.sadapay.app",
+     "source": "B2 2026-11-29: Play developer 'SadaPay' (email+website), 5,000,000+ installs, \"SadaPay: Money made simple\""
+    }
+   ]
+  },
+  {
+   "name": "NayaPay",
+   "site": "nayapay.com",
+   "keywords": [
+    "nayapay"
+   ],
+   "official_apps": [
+    {
+     "package": "com.nayapay.app",
+     "source": "B2 2026-11-29: Play developer 'NayaPay' (email+website), 5,000,000+ installs, \"NayaPay\""
+    }
+   ]
+  }
+ ]
+}
