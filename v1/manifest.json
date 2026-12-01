@@ -4,12 +4,24 @@
    "sha256": "477d6c8b1ec3241d4e7408a5c8447a9addab8d82ae5cc1a0fe4c341846922417",
    "size": 30976
   },
+  "malware_apk_sha256.txt": {
+   "sha256": "b8d31961313025195624d76a66f2f862d1580cc7c1bb6519a1aaf490ab9f7bf1",
+   "size": 1056
+  },
+  "malware_c2_domains.txt": {
+   "sha256": "7ab0178d62070412289c55545c3f2e878d4a8f3163d03bd99d280316cc13e39a",
+   "size": 823
+  },
+  "malware_c2_ips.txt": {
+   "sha256": "dddcfbdb3257e33ad110081f247975b8ca76d7fce9ddf91248a6bd5101d7251a",
+   "size": 586
+  },
   "phishing_recent.txt": {
-   "sha256": "150dc65a4432a9955377b9d68dbbf25ab5599e44220e8a7b483b2b6ebaec58aa",
-   "size": 8256
+   "sha256": "d32bd612b595552f913438094c8467b2a5844f189588f13a5985775133a74462",
+   "size": 16704
   }
  },
  "format": 1,
- "published": "2026-11-30T14:01:46Z",
- "sequence": 1796047306
+ "published": "2026-12-01T05:05:16Z",
+ "sequence": 1796101516
 }
