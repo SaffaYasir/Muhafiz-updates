@@ -13,15 +13,15 @@
    "size": 876
   },
   "malware_c2_ips.txt": {
-   "sha256": "6aa86219b077dcfbabb723628e3d82798a8ba79713e98d1ad0d14a9ca496ed53",
-   "size": 611
+   "sha256": "319a1cfe6dc359c6285703378c1dcf507a82e105ca20a8700edcbe4724d90dd8",
+   "size": 639
   },
   "phishing_recent.txt": {
-   "sha256": "d5ed4d06f5e985be6f58c11dd2fc20f272c85441f4b9416304d227df8443210e",
-   "size": 25035
+   "sha256": "066d18a95659609d31e4e1c582f014383526f18fa5e9b21e3f025aef87a1fa15",
+   "size": 34625
   }
  },
  "format": 1,
- "published": "2026-12-02T12:41:06Z",
- "sequence": 1796215266
+ "published": "2026-12-03T16:53:55Z",
+ "sequence": 1796316835
 }
