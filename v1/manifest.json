@@ -5,8 +5,8 @@
    "size": 30976
   },
   "malware_apk_sha256.txt": {
-   "sha256": "5457d2b54779131f0849de742846b57e64af4d1f348a50ee461a19c360cc56d7",
-   "size": 1278
+   "sha256": "754bd77c9ec555cf68922e0bd4828db159dbcc64d5ef93459cb18ded1f49b047",
+   "size": 2374
   },
   "malware_c2_domains.txt": {
    "sha256": "1ef95d54c44d7590d98b497ccb08cdc428539091cf56877d3c093f3b2a4c8228",
@@ -17,11 +17,11 @@
    "size": 639
   },
   "phishing_recent.txt": {
-   "sha256": "066d18a95659609d31e4e1c582f014383526f18fa5e9b21e3f025aef87a1fa15",
-   "size": 34625
+   "sha256": "a9a2ebd52f7bd073ede383fb57b980e4d8c599278bf4b6d6defca07e9752278c",
+   "size": 45354
   }
  },
  "format": 1,
- "published": "2026-12-03T16:53:55Z",
- "sequence": 1796316835
+ "published": "2026-12-04T13:43:54Z",
+ "sequence": 1796391834
 }
