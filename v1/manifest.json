@@ -17,11 +17,11 @@
    "size": 639
   },
   "phishing_recent.txt": {
-   "sha256": "a9a2ebd52f7bd073ede383fb57b980e4d8c599278bf4b6d6defca07e9752278c",
-   "size": 45354
+   "sha256": "2f9bbeaf2ea345ac5ba4c237c5518238ba96ea57342f2d221f546b1075ad9d6d",
+   "size": 54275
   }
  },
  "format": 1,
- "published": "2026-12-04T13:43:54Z",
- "sequence": 1796391834
+ "published": "2026-12-05T11:11:25Z",
+ "sequence": 1796469085
 }
