@@ -48,7 +48,10 @@ def fetch(name, url, headers=None):
         print(f'{name}: not available ({type(e).__name__} {code})'.rstrip()); return []
 
 
-urls = fetch('OpenPhish community feed', 'https://openphish.com/feed.txt')
+# OpenPhish was the first source here, but its Terms of Use (openphish.com/terms.html, checked 8 Dec 2026) forbid making
+# its data available to third parties without written consent, so it is NOT published to phones. It is still used for
+# testing in Colab (academic research, cited as www.openphish.com). phishunt.io publishes every feed under CC0 1.0.
+urls = fetch('phishunt.io (CC0, last 24 h)', 'https://phishunt.io/feed.txt')
 if os.environ.get('ABUSECH_KEY'):                                   # URLhaus: malware download links added in the last 30 days
     urls += fetch('URLhaus recent', 'https://urlhaus.abuse.ch/downloads/text_recent/', {'Auth-Key': os.environ['ABUSECH_KEY']})
 
@@ -61,8 +64,8 @@ keep = sorted(seen, key=lambda s: (seen[s], s), reverse=True)[:MAX_SITES]
 json.dump(dict(sorted(seen.items())), open(STATE, 'w'), indent=0)
 
 files = {
-    'phishing_recent.txt': ('# Muhafiz: sites reported in the last %d days. Sources: OpenPhish community feed (openphish.com)%s.\n'
-                            % (KEEP_DAYS, ', URLhaus recent (abuse.ch)' if os.environ.get('ABUSECH_KEY') else '')
+    'phishing_recent.txt': ('# Muhafiz: sites reported in the last %d days. Sources: phishunt.io (CC0 1.0)%s.\n'
+                            % (KEEP_DAYS, ', URLhaus recent (abuse.ch, not-for-profit use under its Terms of Use)' if os.environ.get('ABUSECH_KEY') else '')
                             + '\n'.join(sorted(keep)) + '\n').encode(),
 }
 if os.path.exists('base/bank_catalog.json'):                     # optional: without it the phones keep their built-in catalogue
