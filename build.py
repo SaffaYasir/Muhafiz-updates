@@ -6,12 +6,13 @@ Builds v1/ for the phone and signs it:
   v1/malware_c2_domains.txt   control servers of ANDROID malware (ThreatFox, last 90 days): "domain,family"   } need the
   v1/malware_apk_sha256.txt   SHA-256 of reported Android malware APKs (MalwareBazaar, last 365 days): "hash,family" } ABUSECH_KEY secret
   v1/malware_c2_ips.txt   control servers of Android malware reached by IPv4/IPv6 address (ThreatFox ip:port, last 30 days): "ip,family"
+  v1/stalkerware.txt     known stalkerware / monitoring apps and their servers (Echap, CC BY 4.0): "kind:key,name"
   v1/manifest.json        sequence number, time, and SHA-256 + size of each file
   v1/manifest.sig         ECDSA P-256 / SHA-256 signature of manifest.json (key: secret UPDATE_SIGNING_KEY)
 Nothing is re-signed when no file changed, so the phone only downloads real changes.
 """
 import base64, datetime as dt, hashlib, ipaddress, json, os, re
-import requests, tldextract
+import requests, tldextract, yaml
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 
@@ -132,6 +133,26 @@ if os.environ.get('ABUSECH_KEY'):
             if d.get('signature') and re.fullmatch(r'[0-9a-fA-F]{64}', str(d.get('sha256_hash', '')))]   # only samples named as a family
     files['malware_apk_sha256.txt'] = keep_list('state/apk_first_seen.json', apks, 365, 200_000,
                                                   'SHA-256 of reported Android malware APKs, last 365 days. Source: MalwareBazaar (abuse.ch)')
+
+def stalkerware(ioc, watch):
+    """Echap stalkerware indicators (CC BY 4.0, github.com/AssoEchap/stalkerware-indicators) as "kind:key,name" lines:
+    pkg = package name, cert = SHA-1 of the signing certificate, c2 = server name (vendor websites left out, so a browser
+    opening one is not called infected), watch = monitoring / parental-control app (shown, not scored)."""
+    nm = lambda e: re.sub(r'[^A-Za-z0-9 ._()-]', '', e['name'])[:60]
+    web = {w.lower() for e in ioc for w in e.get('websites') or []}
+    rows = {f'pkg:{p},{nm(e)}' for e in ioc for p in e.get('packages') or []}
+    rows |= {f'cert:{c.upper()},{nm(e)}' for e in ioc for c in e.get('certificates') or [] if re.fullmatch(r'[0-9A-Fa-f]{40}', c)}
+    rows |= {f'c2:{d},{nm(e)}' for e in ioc for d in map(str.lower, (e.get('c2') or {}).get('domains') or [])
+             if d not in web and d not in PLATFORM_ROOTS and SITE.match(d) and ext(d).top_domain_under_public_suffix}
+    rows |= {f'watch:{p},{nm(e)}' for e in watch for p in e.get('packages') or []}
+    return ('# Stalkerware indicators by Echap, CC BY 4.0. kind:key,name\n' + '\n'.join(sorted(rows)) + '\n').encode()
+
+try:
+    raw = 'https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/'
+    files['stalkerware.txt'] = stalkerware(*(yaml.safe_load(requests.get(raw + f, headers=UA, timeout=60).text) for f in ('ioc.yaml', 'watchware.yaml')))
+except Exception as e:                                              # source down: publish the last good copy again
+    print(f'stalkerware: not available ({type(e).__name__})')
+    if os.path.exists(f'{OUT}/stalkerware.txt'): files['stalkerware.txt'] = open(f'{OUT}/stalkerware.txt', 'rb').read()
 
 entries = {n: {'sha256': hashlib.sha256(b).hexdigest(), 'size': len(b)} for n, b in files.items()}
 old = json.load(open(f'{OUT}/manifest.json')) if os.path.exists(f'{OUT}/manifest.json') else {}
