@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install
-        run: pip install -q requests tldextract cryptography
+        run: pip install -q requests tldextract cryptography pyyaml
       - name: Build and sign
         run: python build.py
         env:
