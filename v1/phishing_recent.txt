@@ -48,6 +48,7 @@
 1dczk-1vk-se57-6ft2t-04122026-hh.pages.dev
 1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev
 1kuhb-9r3-5pax-8bv6w-03122026-hh.pages.dev
+1n8-cw0.com
 1ub2s-3u9-ye76-b7cuh-05122026-aa.pages.dev
 1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev
 1x9do-1d4-xfwf-trnr2-02122026-aa.pages.dev
@@ -297,6 +298,8 @@ amvk1-9pp-8tkw-nmf1u-21-11-2026-aa.pages.dev
 ananarcisio.github.io
 anotherlife.net.au
 anpostcustom.com
+anthropic-console.com
+anthropic-hub.com
 apekshyapuri.github.io
 apije.help
 app-official-ledger.pages.dev
@@ -304,6 +307,7 @@ app-trezor-starts.pages.dev
 app-us-ledger.pages.dev
 app81-facebook.blogspot.com
 appcopharma.co
+apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
@@ -315,6 +319,7 @@ aqe3h-6zm-9q17-kmq66-05122026-aa.pages.dev
 aquamarine-melomakarona-dd372a.netlify.app
 arb5o-5zg-hfl7-cm6gd-02122026-aa.pages.dev
 argocts.com
+arroz.site
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asia-wa.blogspot.com
 aske321s.netlify.app
@@ -402,10 +407,12 @@ bfn68awg-djdxrgrhqysp-oofdmeiqkjd-uloganojfkkj.pages.dev
 bhaskar2501.github.io
 bhimkantgope.github.io
 bhrd0-h8p-ugno-n92o6-01122026-aa.pages.dev
+bian-binance.cn
 big-shopee357.blogspot.com
 bigshopee597.blogspot.com
 binance-channel.com
 binance-news.blogspot.com
+binance-pnl.vercel.app
 binance-promo-code.vercel.app
 binance-psi-eosin.vercel.app
 binance-red-packet.vercel.app
@@ -550,6 +557,7 @@ cerxui.help
 chanbomaydi-63746.vercel.app
 chandrashekarayya.github.io
 chanseo-ux.github.io
+chat-whatsapp-phi.vercel.app
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
@@ -967,6 +975,7 @@ fuzzyasteroid.xyz
 fwh.is
 fxwywj4587-34789183983-diegcbqzec-hxkjtzez-y1w078sxj.pages.dev
 fyriydfgcvxyjuf.blogspot.com
+g02.click
 g4xzg-hip-lctj-u9h7v-04122026-aa.pages.dev
 g5.lu
 g7inu-vou-r96q-i72y3-02122026-aa.pages.dev
@@ -1048,6 +1057,7 @@ googleplsky.com
 googlerecovery.email
 googlerelayinbox.blogspot.com
 googlesupportt.netlify.app
+googleyahooaol.com
 gqm8b-n68-h8jk-ifopa-05122026-hh.pages.dev
 grandprize-shopee468.blogspot.com
 granometrics.io
@@ -1217,6 +1227,7 @@ instagramfollowersfake.blogspot.com
 instagramincreasefollowers.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
+instagramlogin08.blogspot.com
 instagramlogin124.blogspot.com
 instagramlogin24.blogspot.com
 instagramlogin68.blogspot.com
@@ -1779,6 +1790,7 @@ ouegw.org.cn
 outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
+outlook1.cc
 outlookmail.social
 outlookmails.de
 outlooksmnail.top
@@ -1813,6 +1825,7 @@ pembatalan-pinjaman-paylater.netlify.app
 pemenanghadiahundian.blogspot.com
 pemenangshopee54.blogspot.com
 peoplehello.ru
+perfamoria1847.world
 perfectgiftchoice.life
 periclesyoung.github.io
 pestahadiahshopeeid.blogspot.com
@@ -1821,6 +1834,7 @@ ph-whatsapp.com
 phantom-eight-nu.vercel.app
 photos-instagram.vercel.app
 pj-acessos.com
+pl-6435523432.shop
 pl-team.top
 plaskel-biz-yundrix-tromvale.pages.dev
 platform-kraken.cc
@@ -2442,6 +2456,7 @@ sugar-outlook.com
 suhuyuan.com
 suite-app-docs-trezr.typedream.app
 suite-trezor-auth-sso.typedream.app
+suite-trezr-hub.onrender.com
 sup-robertgaulin359.pages.dev
 support-apple.help
 support-appleld.info
@@ -2538,6 +2553,8 @@ tremvok-biz-plandor-kishvel.pages.dev
 trezo-bridgg.pages.dev
 trezo.shop
 trezor-eo-startd.pages.dev
+trezor-wallets-json-loading.vercel.app
+trezor-wallets-json-patch.vercel.app
 trezorguide.vercel.app
 trezorstart.net
 trezos-uite-apps.pages.dev
@@ -2720,6 +2737,7 @@ w66mz-egt-w7gz-ln5ru-05122026-hh.pages.dev
 waleed-rafi.github.io
 wallet-live-recovery.pages.dev
 walletconnect-opal.vercel.app
+wallets-trezor-cloud-topology.vercel.app
 wallpaperartisan.co.id
 wame-cs.cyou
 waplusapks.net
