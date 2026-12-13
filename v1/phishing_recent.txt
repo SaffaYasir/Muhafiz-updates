@@ -13,6 +13,7 @@
 0365tt.com
 0438-67ae-colnbase-listings.pages.dev
 05jas-j9h-llh8-8s55o-20-11-2026-aa.pages.dev
+0691323-coinbase.com
 06a8a063.workers.dev
 06edr-jro-v3uf-f6ur0-02122026-aa.pages.dev
 09jpsdp0r-118304427-zxpnjggnoxsl-fb1bjub.pages.dev
@@ -110,6 +111,7 @@
 40hvg-fw6-uny9-hff13-26-09-2026-aa.pages.dev
 4106m-12i-dapv-crzf0-23-11-2026-aa.pages.dev
 4237492145-cqbzknu-1760631-3446229.pages.dev
+42c7-1c3e-coinbase-listing-solana.pages.dev
 43acr-eo8-o89t-gk9pz-05122026-aa.pages.dev
 44433l.com
 46lk4-ok2-olt5-u58j4-02122026-aa.pages.dev
@@ -209,6 +211,7 @@
 991y3-yo5-oxkm-glox2-20-11-2026-aa.pages.dev
 99n-oc7l-lwnj5u-ag72-7ndf6b.pages.dev
 9bk8y-mzk-zijn-ysqfz-02122026-aa.pages.dev
+9d44-b919-coinbase-listing-evm.pages.dev
 9edvi-ngm-qmp1-rgi37-05122026-hh.pages.dev
 9eo5x-unm-qox5-ow6v7-18-11-2026-aa.pages.dev
 9fmae-yee-1ent-ffezh-02122026-aa.pages.dev
@@ -233,6 +236,7 @@ abdulwahab2004.github.io
 abhijitroy893.github.io
 access-en-ledgercompp.typedream.app
 access-ledger-help.square.site
+accounts-appleid.com
 acct-goog1e.com
 adarsh000087.github.io
 adbdocsmzxfilesaxxczsaepdfdocxanma.pages.dev
@@ -258,7 +262,11 @@ ahmad-netflix-portfolio-ujir.vercel.app
 aht.io
 ahxcy.top
 ai-girlfriend.lat
+ai-girlfriends.cfd
+ai-girlfriends.lat
+ai-girlfriends.sbs
 aidalarue80y544ils3.workers.dev
+aigirlfriend.lat
 airbnb-clone-riyadh-dev.vercel.app
 airbnb-clone-six-chi.vercel.app
 airbnb-clone-tawny-ten.vercel.app
@@ -311,6 +319,7 @@ anthropic-globals.com
 anthropic-hub.com
 apekshyapuri.github.io
 apije.help
+apkpure.co.in
 app-facebook.vercel.app
 app-official-ledger.pages.dev
 app-trezor-starts.pages.dev
@@ -556,6 +565,7 @@ ccs-h29s.vercel.app
 ce83-4c29-5133-c0inbase-list.pages.dev
 ceastier43-bloxiej-9283jinnyahe.pages.dev
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
+celalnuriakgun.com
 centre-google.com
 cerboti.sbs
 cerboti.top
@@ -627,6 +637,7 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 concave-mercury-608652.framer.app
+connect-trezorr-io-start-us.pages.dev
 connectdappspro.live
 connecte-access.com
 consultaserasa.online
@@ -694,6 +705,7 @@ dazvani-kelmoro-vurkelo.pages.dev
 dazvori-kormuko-zavmero.pages.dev
 dcmoviesapi.netlify.app
 de-paypal-sec.com
+dee8-9fd1-coinbase-listing-evm.pages.dev
 defendid.us
 delacion.com
 demo-bancaria-astro.vercel.app
@@ -750,6 +762,7 @@ drimveth-biz-plurbash-grimaro.pages.dev
 drimvord-biz-flaskon-grenteli.pages.dev
 drimvost-biz-plandrel-kurvash.pages.dev
 drimvost-biz-trandbash-yuleli.pages.dev
+drive-google.org
 drive03.com
 drivost-bizz-nelquar-bromtex.pages.dev
 dropboxpdf.com
@@ -896,6 +909,7 @@ facebook-reward.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
+facebook-six-delta.vercel.app
 facebook-space.blogspot.com
 facebook-support-secure.vercel.app
 facebook-system.blogspot.com
@@ -1145,6 +1159,7 @@ hhp-h29p.vercel.app
 hj8it-ux7-w1u7-5f02p-08-09-2026-aa.pages.dev
 hk-whatsapp-live.com
 hk-whatsapp-now.com
+hk-whatsapp-talk.com
 hkzpx.cc
 hloy3-fdh-gm87-elixv-19-11-2026-aa.pages.dev
 hlsys-30r-wghz-9um6q-20-11-2026-aa.pages.dev
@@ -1340,6 +1355,7 @@ jhswf-ehz-gsfd-rkckr-17-11-2026-aa.pages.dev
 jiej.square.site
 jimdofree.com
 jin8q-b5w-k21q-ka60q-10-11-2026-aa.pages.dev
+jj-facebook.blogspot.com
 jkhjkjk.workers.dev
 jllck-xx2-q188-vegb9-23-11-2026-aa.pages.dev
 jm7me-9h4-tl7h-kyzov-05122026-hh.pages.dev
@@ -1604,6 +1620,7 @@ medicalneighbor.com
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
+meets-google.app
 mehdisalmi201-coder.github.io
 mellifluous-cuchufli-f95b1f.netlify.app
 meraksoul.com
@@ -1643,7 +1660,9 @@ mhbkt42bfrn-xwldgskr-1d6c3f-mhb11c.pages.dev
 mi-santander.com
 miarrh.square.site
 microsoft-alerts.org
+microsoft-cloudplatform.com
 microsoft-online.gr
+microsoft-serverinfra.com
 microsoft-ssl.com
 microsoft-teams-online.com
 microsoft-teams-web.com
@@ -1841,6 +1860,7 @@ openseavxr.vercel.app
 oqg-h29g.vercel.app
 orange-reunion-v2.webflow.io
 organic-zebra-658936.framer.app
+orientethanol.com
 orrofunlive.pro
 os52xsv90-84626886160-651673042-f1b67xa0jpq-ixemgpvn.pages.dev
 ossama-instagram.vercel.app
@@ -1895,6 +1915,7 @@ pgslot-truewallet-official.pages.dev
 ph-whatsapp.com
 phantom-eight-nu.vercel.app
 photos-instagram.vercel.app
+pivotino.com
 pj-acessos.com
 pl-6435523432.shop
 pl-oferta748294820.shop
@@ -1935,8 +1956,10 @@ poiuytflkyrsd.pages.dev
 poorvirathi-1026.github.io
 portal-upholdo-en.square.site
 postdot.top
+posthost.cyou
 postlots.top
 postoffer32.top
+postop.top
 povkn-wag-vd4w-ef1cz-05122026-hh.pages.dev
 pr-universe.com
 pranaykumarreddy284-ux.github.io
