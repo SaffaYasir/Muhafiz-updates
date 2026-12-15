@@ -5,20 +5,20 @@
    "size": 30976
   },
   "malware_apk_sha256.txt": {
-   "sha256": "055eb7f1fee1e1ef104699f27b165d962eadcc31c07101c93887171c7d02516f",
-   "size": 9089
+   "sha256": "4f2b72c15b3d25290b0ce3f06493e93a621eaec585e16f4afa9d366af8c92183",
+   "size": 9311
   },
   "malware_c2_domains.txt": {
-   "sha256": "4574ac2d613ca768ed835ad71499084d63dde7873f557cedb6cf9e508f7ea352",
-   "size": 913
+   "sha256": "dafaf3f4913d9ea8593f87c4241fae542d5e3aa60f7215bab80957250a49699f",
+   "size": 1102
   },
   "malware_c2_ips.txt": {
-   "sha256": "0ef33708deacd7a7fa09a4f51e637cb57dac406294321bc5a92a8a7522927966",
-   "size": 787
+   "sha256": "2e6d52b90b0585f12389ba23160608838ffc87e1a61a4992c664d7ac382a4fc5",
+   "size": 875
   },
   "phishing_recent.txt": {
-   "sha256": "77e05f18f335ded6803ef37431cb3ed6eaa7919a69c30a130b343092b07b7e15",
-   "size": 97527
+   "sha256": "780a4b99a8fdadfaad915e26a819c19cebbdf37fc477060320aa46c9351398c4",
+   "size": 98234
   },
   "stalkerware.txt": {
    "sha256": "96cfeea6c70ef5a05cca646ae37b84810bf7854c30795c0dd8e6fb65d705b4c3",
@@ -26,6 +26,6 @@
   }
  },
  "format": 1,
- "published": "2026-12-14T17:59:32Z",
- "sequence": 1797271172
+ "published": "2026-12-15T22:09:13Z",
+ "sequence": 1797372553
 }

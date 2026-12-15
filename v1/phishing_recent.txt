@@ -197,6 +197,7 @@
 860930874-4674543054-7255144594-thxr9jue4l.pages.dev
 8670471-iqhs0sa-i5z39spa-tzcgaqvlia-7ftlb2kzf6.pages.dev
 86z12-pzn-3h9c-gtp5o-22-11-2026-aa.pages.dev
+8f14-4522-coinbase-listing-evm.pages.dev
 8f2jh-pmg-zu8e-apb8n-02122026-aa.pages.dev
 8fejt-g3z-upvt-3ngf2-05122026-aa.pages.dev
 8gg2j-p33-iefm-dhk3j-21-11-2026-aa.pages.dev
@@ -300,6 +301,7 @@ amazon-finance-ai.com
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-service.us
+amazon-publishers.co
 amazon-revss.com
 amazon-section-opal.vercel.app
 amazon-slots.buzz
@@ -330,6 +332,7 @@ app-facebook.vercel.app
 app-official-ledger.pages.dev
 app-trezor-starts.pages.dev
 app-us-ledger.pages.dev
+app-whatsapp-hl.com
 app81-facebook.blogspot.com
 appcopharma.co
 apple-account-check.com
@@ -635,6 +638,7 @@ coinbase-vault.firebaseapp.com
 coinbase-vault.onrender.com
 coinbase.am.in
 coinbaseassets.com
+coinbasehelpmgmt.com
 coinbaseprotect.com
 coinbases-support.vercel.app
 coinbasevault.onrender.com
@@ -681,6 +685,7 @@ customer-sp-hernandespule.pages.dev
 customer-sp-opwincouresilvia.pages.dev
 cute-zebra-164494.framer.app
 cyberfish.io
+cybersecure.vip
 cz-facebook.blogspot.com
 d165.dpdns.org
 d1s2kc8klybwn0.cloudfront.net
@@ -778,6 +783,7 @@ drimvost-biz-trandbash-yuleli.pages.dev
 drive-google.org
 drive03.com
 drivost-bizz-nelquar-bromtex.pages.dev
+dropbox-signup.pages.dev
 dropboxpdf.com
 dt7pv-hgw-shbw-2x4tq-11-10-2026-aa.pages.dev
 dtoneycpa.com
@@ -837,6 +843,7 @@ encurtador.dev
 eng-gemini-app.typedream.app
 eng-upholld-en.square.site
 enlacedirectointagram.blogspot.com
+enterprisesupportcenter.com
 epicgenetics.com
 epicgtx.com
 eqeum.top
@@ -936,6 +943,7 @@ facebook-verification-system3.blogspot.com
 facebook-verification-system5.blogspot.com
 facebook-visitantes.blogspot.com
 facebook-vn-com.blogspot.com
+facebook-vu.blogspot.com
 facebook-www.blogspot.com
 facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
@@ -1157,6 +1165,7 @@ hashnode.dev
 hbkpt80gpx-xldzw28qvj-8e7f0b-xlq91k.pages.dev
 hc4yc6e77ic2-6rzwcis6zh8-cw6thwcn7g-t0ua7idg9oi.pages.dev
 hca-h29a.vercel.app
+hccspead.com
 hdm.com.vn
 healthcarepatientportal.com
 healthyemployee.me
@@ -1164,6 +1173,7 @@ healthyhockeymom.com
 hediye-merkezi-2026.github.io
 hellzing.my.id
 help-io-trezo-en.pages.dev
+help-ledger-live-loginwallet-suppor.vercel.app
 help-lgerr-start.pages.dev
 help-live-ledgar.pages.dev
 help-netcoiins-page.square.site
@@ -1186,6 +1196,7 @@ hoferta.shop
 home--trez-io-start.pages.dev
 home-suite-trezor-io.pages.dev
 homeworkidk.netlify.app
+hopkinstrusted-onedrive.com
 hostcreators.sk
 hostel.town
 hoteltodoincluido.org
@@ -1434,11 +1445,13 @@ kind-strategy-601626.framer.app
 kjeautstidwmqfc.workers.dev
 kk3399.top
 kkucoin-pro-in.square.site
+klarna-suprt.zapto.org
 klarnaplayes.shop
 kleinenzegen.de
 kleoservice.ru
 knowledgeable-begin-108144.framer.app
 kntn.ly
+kodexglobal.com
 kolbaop.top
 konfirmasi-segera.netlify.app
 konfirmasidana.netlify.app
@@ -1513,6 +1526,7 @@ ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledger-live-loginn-io.pages.dev
 ledger-vault.square.site
+ledgerlivehelpdesk.com
 ledgerwallet-connect.pages.dev
 ledgr-com-in.square.site
 ledgr-live-support.square.site
@@ -1629,6 +1643,7 @@ mavzuko-kelmero-dorkavi.pages.dev
 mavzuri-mpt-felqaro-r8x9me65.pages.dev
 mb-facebook.blogspot.com
 mdeqj-l1y-yxeb-7j47l-02122026-aa.pages.dev
+mdkamran623.github.io
 mdrglobalmall.com
 me-l.co
 meagspa.com
@@ -1678,13 +1693,19 @@ mhbkt42bfrn-xwldgskr-1d6c3f-mhb11c.pages.dev
 mi-santander.com
 miarrh.square.site
 microsoft-alerts.org
+microsoft-cloudinfra.com
 microsoft-cloudplatform.com
+microsoft-cloudresources.com
+microsoft-computeservices.com
 microsoft-online.gr
 microsoft-serverinfra.com
 microsoft-ssl.com
 microsoft-teams-online.com
 microsoft-teams-web.com
 microsoft-telemetry.at
+microsoft-virtualcompute.com
+microsoft-virtualservers.com
+microsoft-vpshosting.com
 microsoft-webteams.com
 microsoft0117.vercel.app
 microsoft365businessbasic.com
@@ -1693,6 +1714,8 @@ microsoftjk.eu.org
 microsoftonline-auth.com
 microsoftonline-sharepoint.online
 microsoftonlne.com
+microsofts.com.de
+microsofts.us.com
 microsoftsignin.azurewebsites.net
 microsoftspros.com
 microsoftwordob.blogspot.com
@@ -1754,6 +1777,7 @@ my-kraken.com
 my-kraken.ru
 my-site-101806-108952.square.site
 my-whatstapp.com
+mybcgam.com
 mybell-box-104044.square.site
 mycircleonline.com
 mydhlapp.com
@@ -1916,6 +1940,7 @@ payment-rosy-phi.vercel.app
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-signin.netlify.app
+paypal-support-portal.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall-login.blogspot.com
@@ -1938,6 +1963,7 @@ photos-instagram.vercel.app
 pivotino.com
 pj-acessos.com
 pl-6435523432.shop
+pl-oferta-zakupteraz56125.shop
 pl-oferta748294820.shop
 pl-ogloszenie697382133.shop
 pl-qq.top
@@ -2302,6 +2328,7 @@ skovrix-biz-trumval-grendish.pages.dev
 skunc-bnu-h5qm-00zuz-02122026-aa.pages.dev
 sls-h29s.vercel.app
 smallflyingarts.net
+smar9392012091.skin
 smarredev.github.io
 sme007.github.io
 snaily.top
@@ -2748,6 +2775,7 @@ us.cc
 us340-urp-y950-c9reg-05122026-aa.pages.dev
 us35zoom.us
 us44zoom.us
+us48zoom.us
 usb-h29b.vercel.app
 uscbpgov.org
 uspostaldirect.com
@@ -2916,10 +2944,12 @@ whafsyetwepp.vip
 whastsaqq.com
 whatdewpp.cyou
 whatdewppt.cyou
+whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
 whatsapp-main.vercel.app
+whatsapp-mdd.top
 whatsapp-quickchat.vercel.app
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
