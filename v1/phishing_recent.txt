@@ -101,6 +101,7 @@
 37q28w-ca2oh-3yjrqn-daxl.pages.dev
 3888y-use-92zd-9f5vd-20-11-2026-aa.pages.dev
 38m9r-160-vy35-vxd2u-01122026-aa.pages.dev
+3d1e-4522-coinbase-listing-evm.pages.dev
 3dswv-d7c-6hqs-nwj15-01122026-hh.pages.dev
 3e7e-9537-coinbase-listing-evm.pages.dev
 3ki62-9w2-6fk3-d6g7t-04122026-aa.pages.dev
@@ -234,7 +235,9 @@ a08tei4c2bd5-2v4bm59m0u-rtwtgyycc-dymlzdfcrojl-zcahkalotk.pages.dev
 a2zapk.co
 a2zapk.dev
 a365756.com
+a670-4522-coinbase-listing-evm.pages.dev
 a6f7d-u81-og3b-gvvw8-17-11-2026-aa.pages.dev
+a893-4522-coinbase-listing-evm.pages.dev
 aaa-105662.square.site
 abakotest.com.ar
 abdulwahab2004.github.io
@@ -348,6 +351,7 @@ aq4ff.top
 aqe3h-6zm-9q17-kmq66-05122026-aa.pages.dev
 aquamarine-melomakarona-dd372a.netlify.app
 arb5o-5zg-hfl7-cm6gd-02122026-aa.pages.dev
+arbisoft.pk
 argocts.com
 arroz.site
 ashy-moss-0bc074f03.5.azurestaticapps.net
@@ -374,6 +378,7 @@ ausr3-nux-na2x-gjukk-02122026-aa.pages.dev
 australiacentral-01.azurewebsites.net
 auth-en-atomic-cdn-sso.webflow.io
 auth-io-netcoins-netcoins.square.site
+auth-scotiabank.com
 auth-secure.me
 auth.properties
 authentication.ms
@@ -442,6 +447,7 @@ bhaskar2501.github.io
 bhimkantgope.github.io
 bhrd0-h8p-ugno-n92o6-01122026-aa.pages.dev
 bian-binance.cn
+bidimensionalstudios.com
 big-shopee357.blogspot.com
 bigshopee597.blogspot.com
 binance-channel.com
@@ -770,6 +776,7 @@ downloads-outlook.com
 dpd-ie-kmr.club
 dpd-lalnira.click
 dpd-packages.club
+dpd-polnexa.com
 dpdicz.top
 dpdvipr.click
 dpjqlbjessqn-bnkmkczgtkgy-xr7q5gtgxs2q-97139574.pages.dev
@@ -2273,6 +2280,7 @@ sendfiend.com
 sendsecure.eu
 senes.at
 sensitive-whoever-338262.framer.app
+seo-stepen-google-jang-nam.pages.dev
 seranomiruku1.github.io
 servidordeatualizacao.digital
 sescalante-debug.github.io
@@ -2790,6 +2798,7 @@ us340-urp-y950-c9reg-05122026-aa.pages.dev
 us35zoom.us
 us44zoom.us
 us48zoom.us
+us50zoom.us
 usb-h29b.vercel.app
 uscbpgov.org
 uspostaldirect.com
@@ -2920,6 +2929,7 @@ wallpaperartisan.co.id
 wame-cs.cyou
 wap--whatsapp.com
 waplusapks.net
+wapstatic--whatsapp.com
 wasmer.app
 watc.top
 wbmilsportal.workers.dev
@@ -2958,6 +2968,7 @@ whafsyetwepp.vip
 whastsaqq.com
 whatdewpp.cyou
 whatdewppt.cyou
+whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app

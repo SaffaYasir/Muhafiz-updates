@@ -17,8 +17,8 @@
    "size": 899
   },
   "phishing_recent.txt": {
-   "sha256": "ceb6f1dde823315df3751bbf51ff829f84a7f82a54794a7c6853bc37bb1e7282",
-   "size": 98549
+   "sha256": "84e11f72404e59d7f7c4303e786b1d46313903b4f0f1361b5cd1e514a0e3447b",
+   "size": 98841
   },
   "stalkerware.txt": {
    "sha256": "96cfeea6c70ef5a05cca646ae37b84810bf7854c30795c0dd8e6fb65d705b4c3",
@@ -26,6 +26,6 @@
   }
  },
  "format": 1,
- "published": "2026-12-16T13:45:07Z",
- "sequence": 1797428707
+ "published": "2026-12-16T22:22:08Z",
+ "sequence": 1797459728
 }
