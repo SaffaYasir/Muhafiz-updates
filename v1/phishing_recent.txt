@@ -233,6 +233,7 @@
 a-clone.netlify.app
 a02.azurefd.net
 a08tei4c2bd5-2v4bm59m0u-rtwtgyycc-dymlzdfcrojl-zcahkalotk.pages.dev
+a0auth.com
 a2zapk.co
 a2zapk.dev
 a365756.com
@@ -261,6 +262,7 @@ adobe-secure-37344.vercel.app
 adobe45-document-folder455.blogspot.com
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
+adobepdfronline.lat
 adored-author-977698.framer.app
 aeaqpeuuivn-uob567md-9qvem5wdp8tg-0axluc4ero.pages.dev
 aeternum-whatsapp.pages.dev
@@ -447,6 +449,7 @@ bet83070.com
 bet9815.com
 beta-instagram.vercel.app
 beti2018.github.io
+betterhomeorganization.com
 bfn68awg-djdxrgrhqysp-oofdmeiqkjd-uloganojfkkj.pages.dev
 bhaskar2501.github.io
 bhimkantgope.github.io
@@ -487,6 +490,7 @@ blue-badge-operations.vercel.app
 blue-software.pl
 bmbrjxj-6mhe2p2-fgngiin-91324679-znei4pxq69h.pages.dev
 bmyxt-p6p-mrsf-k9co1-01122026-aa.pages.dev
+bncs.co.mz
 bnext.es
 bnyx0-ukv-grpg-zyg9n-01122026-aa.pages.dev
 boa-online-us.onrender.com
@@ -834,6 +838,7 @@ ebay-seller-center-managedpayments.vercel.app
 ebay-wholesalestore.vip
 ebaybroadway.com
 ebw0n-tme-6cf1-asuhr-09-10-2026-aa.pages.dev
+ec-apple.com
 ec.cc
 ec0d-67ae-colnbase-listings.pages.dev
 echalla.men
@@ -977,6 +982,7 @@ facebookahla.blogspot.com
 facebookbfacebook.blogspot.com
 facebookbusiines.github.io
 facebookctf.vercel.app
+facebookcustomersupportnumber25.blogspot.com
 facebookfakelogin.blogspot.com
 facebookhints.blogspot.com
 facebookk.blogspot.com
@@ -1976,6 +1982,7 @@ paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall-login.blogspot.com
 paypall.shop
+paypallpaymentlinks-oss.github.io
 paypoll-com.github.io
 pe-facebook.blogspot.com
 pectrax-xx-interface-trustcard.pages.dev
@@ -2181,6 +2188,7 @@ rerwi-wm0-7hwm-ex6yr-02122026-aa.pages.dev
 reserveringenavonturenboerderij.nl
 resplendent-moxie-634ae9.netlify.app
 rev.it
+rev0lut-pt.com
 rezemon.biz
 rhywp-2c7-c5hz-lyeky-23-11-2026-aa.pages.dev
 rialona.at
@@ -2656,6 +2664,7 @@ support-konto-netflix.com
 support-netcoins-cloud.square.site
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app
+support-wallet-ledger-live-logincdn.vercel.app
 support24h.app
 supportadminlive.com
 supporte-icloud.com
@@ -2817,6 +2826,7 @@ us35zoom.us
 us44zoom.us
 us48zoom.us
 us50zoom.us
+us54zoom.us
 usb-h29b.vercel.app
 uscbpgov.org
 uspostaldirect.com
