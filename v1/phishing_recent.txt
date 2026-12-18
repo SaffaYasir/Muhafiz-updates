@@ -388,6 +388,7 @@ auth-io-netcoins-netcoins.square.site
 auth-scotiabank.com
 auth-secure.me
 auth.properties
+authaccess-control.com
 authentication.ms
 authenticationpaypal.com
 authenticdegree.com
@@ -706,6 +707,7 @@ ctk1i-2dk-pei9-rrqst-02122026-aa.pages.dev
 currentnewsalerts.com
 customer-sp-hernandespule.pages.dev
 customer-sp-opwincouresilvia.pages.dev
+customercareassist.com
 cute-zebra-164494.framer.app
 cyberfish.io
 cybersecure.vip
@@ -1372,6 +1374,8 @@ instalafacebook.blogspot.com
 insurace-rate.net
 interface-instagram.vercel.app
 internal-alerts.com
+intesa365erix.net
+intesa365erixai.com
 intiveo.com
 intv.io
 io--trezorr.pages.dev
@@ -1502,6 +1506,7 @@ ku7gk-v58-abg9-eq8ix-05122026-hh.pages.dev
 kucoin-funds-frozen.pages.dev
 kucoin-login-faq.pages.dev
 kucoin-referral-code-pt.vercel.app
+kucoin.org.in
 kucoin006.com
 kucoin009.com
 kucoinapp.pages.dev
@@ -1749,6 +1754,7 @@ microsoftonline-sharepoint.online
 microsoftonlne.com
 microsofts.com.de
 microsofts.us.com
+microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftspros.com
 microsoftwordob.blogspot.com
@@ -1971,6 +1977,7 @@ page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
+pagina-instagram.vercel.app
 parentlinkportal.com
 paykmc.com
 payment-rosy-phi.vercel.app
@@ -2009,6 +2016,7 @@ pl-qq.top
 pl-team.top
 pl111226.shop
 plaskel-biz-yundrix-tromvale.pages.dev
+plat-forme.com
 platform-kraken.cc
 plavexmorquandralis-zunbraventhis-qeldrax-nexvath.pages.dev
 plavmarn-biz-skorvund-flumqar.pages.dev
@@ -2176,6 +2184,7 @@ recover-paypal-p73809.com
 recoveryportal-ledger.com
 recreate-instagrampage.vercel.app
 recuu-c4x-ugvh-6ghx0-18-11-2026-aa.pages.dev
+referencement-google-gratuit.com
 reg-kraken.ru
 regent-lighting.co.in
 regis43pichin2026tbs11-17td6543.vercel.app
@@ -2239,6 +2248,7 @@ rulvako-vazkelo-morkumo.pages.dev
 rulvani-mekzaro-zulkelo.pages.dev
 rulzumo-kavdari-zermelo-cu.pages.dev
 rumkelo-vazmori-lurkumo.pages.dev
+russia-icloud.com
 rwd-h29d.vercel.app
 ryb-h29b.vercel.app
 s02920f0f988fffffffff.skin
@@ -2614,6 +2624,7 @@ splendorous-mousse-c7c2fd.netlify.app
 spotify-client-beta.vercel.app
 spotify-clone-demo1.vercel.app
 spotify-clone-psi-seven-85.vercel.app
+spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotify-music-dev.netlify.app
 spotifycareerswebsite.com
@@ -2641,6 +2652,7 @@ started-ldger-live.pages.dev
 statusbuidertzolan.pages.dev
 steam000.com
 steamcommunity.ing
+steampoweredq.com
 stellular-basbousa-d848e0.netlify.app
 steuerquimica.cl
 strictly-by-invitation.workers.dev
@@ -2772,6 +2784,7 @@ trumvix-biz-glandor-skulpex.pages.dev
 trumvul-bizz-plarvost-skeldrix.pages.dev
 trunveth-biz-quolbash-gravund.pages.dev
 trunvost-biz-glorveth-skandmeli.pages.dev
+trust-wallet-eligibility.vercel.app
 trust-wallet-omega.vercel.app
 trustwallet-lime.vercel.app
 trustwallet-ownership.net
@@ -2906,6 +2919,8 @@ viewclass.com
 viewpackagetracking.com
 viewsdocus.sbs
 villarosaboutiquehotels.co.za
+vinted-0ffer.com
+vinted-order453.com
 vinted.repair
 vipbio.net
 viva-brasil-natal.pages.dev
@@ -3019,6 +3034,7 @@ whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
 whatsappo-ten.vercel.app
 whatsappsd.com
+whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
