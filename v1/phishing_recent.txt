@@ -54,6 +54,7 @@
 1dczk-1vk-se57-6ft2t-04122026-hh.pages.dev
 1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev
 1kuhb-9r3-5pax-8bv6w-03122026-hh.pages.dev
+1lets3.com
 1n8-cw0.com
 1ub2s-3u9-ye76-b7cuh-05122026-aa.pages.dev
 1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev
@@ -895,6 +896,7 @@ eu-facebook.blogspot.com
 eucllothesuk-create.github.io
 euo1h-mwgg2-jf6m-vbx14-292l44.pages.dev
 ev-dragder-christopher.pages.dev
+event-googlecloud.com
 eventshouse.app
 eventzones.de
 evonnemoss614337gwsswx5l.workers.dev
@@ -934,6 +936,7 @@ facebook-coin.xyz
 facebook-community.blogspot.com
 facebook-developers.blogspot.com
 facebook-do.blogspot.com
+facebook-eight-orcin.vercel.app
 facebook-esp.blogspot.com
 facebook-eu.blogspot.com
 facebook-facebook1.blogspot.com
@@ -951,6 +954,7 @@ facebook-in.blogspot.com
 facebook-landing-page-clone.vercel.app
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
+facebook-login-center.vercel.app
 facebook-login-facebook.blogspot.com
 facebook-login-it.blogspot.com
 facebook-login-page-clone-six.vercel.app
@@ -1066,6 +1070,7 @@ flwnh-3pr-vuai-e9sgw-12-10-2026-hh.pages.dev
 flyn.im
 flywinlucky.github.io
 fm0831461-oss.github.io
+fmclassicos.com
 fnamazon.com
 fontv.cc
 forminformation.blogspot.com
@@ -1349,6 +1354,7 @@ instagram-open.blogspot.com
 instagram-register.blogspot.com
 instagram-services.com
 instagram-seven-xi.vercel.app
+instagram-teal.vercel.app
 instagram-ten-nu.vercel.app
 instagram-three-xi.vercel.app
 instagram-tip.blogspot.com
@@ -1364,6 +1370,7 @@ instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
 instagramfollowersfree786.blogspot.com
+instagramhelps.vercel.app
 instagramincreasefollowers.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
@@ -2321,6 +2328,7 @@ secur.lat
 secure-act-esl.cfd
 secure-inbox.com
 secure-nda-x-auth.square.site
+secure-paypal.netlify.app
 securebankinggroup.org
 securedsupport-coinbase.com
 securefinancial.eu
@@ -2335,6 +2343,7 @@ senes.at
 sensitive-whoever-338262.framer.app
 seo-stepen-google-jang-nam.pages.dev
 seranomiruku1.github.io
+service-microsoft.info
 servidordeatualizacao.digital
 sescalante-debug.github.io
 sethstais47-commits.github.io
@@ -2645,8 +2654,10 @@ spotify-clone-psi-seven-85.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotify-music-dev.netlify.app
+spotifybd.netlify.app
 spotifycareerswebsite.com
 spotifypremium.in
+spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
 spotifypremiumz.net
@@ -2666,6 +2677,7 @@ stalwart-bienenstitch-4b3b5f.netlify.app
 stalwart-duckanoo-51434b.netlify.app
 stalwart-froyo-b5c17d.netlify.app
 starriftgm.com
+start-faq-trezr.pages.dev
 started-ldger-live.pages.dev
 statusbuidertzolan.pages.dev
 steam000.com
@@ -2693,6 +2705,7 @@ support-google.help
 support-konto-netflix.com
 support-netcoins-cloud.square.site
 support-netflix-konto.com
+support-wallet-ledger-live-login-cd-five.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support-wallet-ledger-live-logincdn.vercel.app
 support24h.app
@@ -2785,6 +2798,7 @@ trdenizmobilekayit.vercel.app
 tremvok-biz-plandor-kishvel.pages.dev
 trezo-bridgg.pages.dev
 trezo.shop
+trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
@@ -3002,6 +3016,7 @@ wdnpv-rjr-77wx-clm01-04122026-hh.pages.dev
 wdynzjrwvvcz-9b48o4jc9x-m5qq3qrzy-hfn0xb9h.pages.dev
 we-track-au.com
 web-ledger-crypto-wallet--us.typedream.app
+web-ledger-live-desktop-cdn.typedream.app
 web-portal.sbs
 web-trezor-io-start-us.vercel.app
 web-uphld-log.square.site
@@ -3223,6 +3238,7 @@ zbwnk-mfh-upah-l4shn-24-10-2026-aa.pages.dev
 zco.mx
 zda.com
 zdxpress.com
+zellepaycare.github.io
 zelmari-kavzuko-davmero.pages.dev
 zelmari-vorkumo-davkelo.pages.dev
 zelmorquandralis-qelbravexonium-nexplaventhis-zorath.pages.dev
