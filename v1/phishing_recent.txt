@@ -93,6 +93,7 @@
 3177550-coinbase.com
 31ncv-mfg-fkz2-38w0b-14-09-2026-hh.pages.dev
 33xa7-c39-d2ma-ccufv-01122026-aa.pages.dev
+346234-google.com
 35-179-33-128.cpanel.site
 36503888.com
 365601.top
@@ -237,6 +238,7 @@ a0auth.com
 a2zapk.co
 a2zapk.dev
 a365756.com
+a4-dpd.pages.dev
 a670-4522-coinbase-listing-evm.pages.dev
 a6f7d-u81-og3b-gvvw8-17-11-2026-aa.pages.dev
 a893-4522-coinbase-listing-evm.pages.dev
@@ -247,6 +249,7 @@ abhijitroy893.github.io
 access-en-ledgercompp.typedream.app
 access-ledger-help.square.site
 accounts-appleid.com
+accounts-recovery.workers.dev
 acct-goog1e.com
 ad46-4522-coinbase-listing-evm.pages.dev
 adarsh000087.github.io
@@ -262,6 +265,7 @@ adobe-secure-37344.vercel.app
 adobe45-document-folder455.blogspot.com
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
+adobeinthepalms.com
 adobepdfronline.lat
 adored-author-977698.framer.app
 aeaqpeuuivn-uob567md-9qvem5wdp8tg-0axluc4ero.pages.dev
@@ -310,10 +314,12 @@ amazon-clone-web-zohaib-memons-projects.vercel.app
 amazon-finance-ai.com
 amazon-game-online.life
 amazon-harshdeep.vercel.app
+amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-revss.com
 amazon-section-opal.vercel.app
+amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
 amazon-slots.rest
@@ -383,6 +389,7 @@ attterrormanager.square.site
 audoryx-s4-biz-casevo-15183972.pages.dev
 ausr3-nux-na2x-gjukk-02122026-aa.pages.dev
 australiacentral-01.azurewebsites.net
+australterrenos.cl
 auth-en-atomic-cdn-sso.webflow.io
 auth-io-netcoins-netcoins.square.site
 auth-scotiabank.com
@@ -468,6 +475,7 @@ binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
 binance-shuttle.com
+binance-spot-52b.pages.dev
 binance-square-portal.vercel.app
 binance-trends.com
 binance-web.com
@@ -793,6 +801,8 @@ dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
 dpdicz.top
+dpdteamac.click
+dpdteamat.click
 dpdvipr.click
 dpjqlbjessqn-bnkmkczgtkgy-xr7q5gtgxs2q-97139574.pages.dev
 dpplo-mmh-yrwt-l619p-01122026-aa.pages.dev
@@ -839,6 +849,7 @@ ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebay-wholesalestore.vip
 ebaybroadway.com
+ebayoverseaonline.shop
 ebw0n-tme-6cf1-asuhr-09-10-2026-aa.pages.dev
 ec-apple.com
 ec.cc
@@ -865,6 +876,7 @@ employmentlawyerlongisland.com
 emyio-ekq-ns2b-2xqkr-05122026-aa.pages.dev
 en-bridge-trezo-cdn.onrender.com
 en-ledgrlive-apps.pages.dev
+en-trezor-hardware-wallets.pages.dev
 en-us-ledge-download.pages.dev
 en-us-start-trez.pages.dev
 en-whatsapp.com
@@ -1136,6 +1148,7 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
+google-paly-store-pakistani-dating-love.pages.dev
 google-static-09.com
 google.com
 google1208.com
@@ -1350,6 +1363,7 @@ instagramdefrancisco.blogspot.com
 instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
+instagramfollowersfree786.blogspot.com
 instagramincreasefollowers.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
@@ -1427,6 +1441,7 @@ jm9gr-qky-mlok-muul6-02122026-aa.pages.dev
 jmh33-tph-p9kq-x2nkt-02122026-aa.pages.dev
 jocular-rabanadas-1ad2b6.netlify.app
 johncarl-adlaon-507.workers.dev
+joker3412.github.io
 josecountertops.ca
 joyful-gnome-60a2c8.netlify.app
 jqxzeo.sbs
@@ -1592,6 +1607,7 @@ lobster-cloud.com
 locdq-k5y-57an-lsuuz-02122026-aa.pages.dev
 log-in-facebook.blogspot.com
 loggin-en-kucoin.pages.dev
+logicpuzzlesystems.top
 login-appleid.info
 login-auth.com
 login-coinbase.net
@@ -1751,6 +1767,7 @@ microsoft365updates.com
 microsoftjk.eu.org
 microsoftonline-auth.com
 microsoftonline-sharepoint.online
+microsoftonlinesecurity.com
 microsoftonlne.com
 microsofts.com.de
 microsofts.us.com
@@ -1972,6 +1989,7 @@ p5t5s-inu-xudz-zhqqx-01122026-aa.pages.dev
 p5upf-peq-zuyl-qykqz-05122026-hh.pages.dev
 p6d6x-eqm-0mzw-3167t-02122026-aa.pages.dev
 paancakebunny.onrender.com
+padmaelectricals.com
 page--trzrlog-devs.pages.dev
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
@@ -2767,6 +2785,7 @@ trdenizmobilekayit.vercel.app
 tremvok-biz-plandor-kishvel.pages.dev
 trezo-bridgg.pages.dev
 trezo.shop
+trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
 trezor-wallets-json-loading.vercel.app
@@ -2922,6 +2941,7 @@ villarosaboutiquehotels.co.za
 vinted-0ffer.com
 vinted-order453.com
 vinted.repair
+vintedverliflcation.com
 vipbio.net
 viva-brasil-natal.pages.dev
 vlandul-bizz-plomdost-glavnex.pages.dev
