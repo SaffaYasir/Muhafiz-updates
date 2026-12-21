@@ -506,6 +506,7 @@ bloxshade.vip
 blrsybt-83216948-021685650651-ltzd2kytea3.pages.dev
 blue-badge-operations.vercel.app
 blue-software.pl
+bluewinggallery.com
 bmbrjxj-6mhe2p2-fgngiin-91324679-znei4pxq69h.pages.dev
 bmyxt-p6p-mrsf-k9co1-01122026-aa.pages.dev
 bncs.co.mz
@@ -637,6 +638,7 @@ chandrashekarayya.github.io
 chanseo-ux.github.io
 chat-whatsapp-phi.vercel.app
 chatgpt-breaf.com
+chatgpt-gcp.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
@@ -690,6 +692,7 @@ coinbse-logine-pro.square.site
 colemancarlo418htj2.workers.dev
 columtech.online
 com-chz.vip
+com-login.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
@@ -1297,6 +1300,7 @@ iban-bu-q3fq.vercel.app
 ibuypostoffices.com
 ic1oud-id.click
 icloud-a-in.com
+icloud-find.us
 icloud-finm.com
 icloud-fotos.app
 icloud-io.com
@@ -1688,6 +1692,7 @@ mail-security-three.vercel.app
 maildns-server.netlify.app
 main-linkdln.com
 malbc-22h-x3kq-7z46q-24-11-2026-aa.pages.dev
+manish-whatsapp-gateway-v6.pages.dev
 mansi16022016.github.io
 map-findmy-signin.live
 marnoxi-kxt-belorai-c1x5fq87.pages.dev
@@ -2030,6 +2035,7 @@ pagina-instagram.vercel.app
 parentlinkportal.com
 paykmc.com
 payment-rosy-phi.vercel.app
+payment-verify-amazon.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-sicherheits-check.com
@@ -2362,6 +2368,7 @@ securefinancial.eu
 securelinkvault.com
 securetechnologies.ae
 securite-lbp.netlify.app
+security-google.my.id
 security-server--godslovelogs29.replit.app
 send-secure-trustwallet-usdt-bip20.vercel.app
 sendfiend.com
@@ -2682,6 +2689,7 @@ spotify-clone-psi-seven-85.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotify-music-dev.netlify.app
+spotify-prasum.netlify.app
 spotifybd.netlify.app
 spotifycareerswebsite.com
 spotifypremium.in
@@ -2834,6 +2842,7 @@ trezor-wallets-json-loading.vercel.app
 trezor-wallets-json-patch.vercel.app
 trezorbackend.com
 trezorguide.vercel.app
+trezorsecurityreport.live
 trezorstart.net
 trezos-uite-apps.pages.dev
 triexemoirblx.github.io
@@ -2894,6 +2903,7 @@ updatedtravel.com
 upheld-in-pro.square.site
 ups-zeta.vercel.app
 us-trezr-start.pages.dev
+us-us05web-id2721.workers.dev
 us.cc
 us340-urp-y950-c9reg-05122026-aa.pages.dev
 us35zoom.us
