@@ -47,6 +47,7 @@
 165-154-255-254.cpanel.site
 176160338524-72ko8qg18pqd-u8kf9p2-752947748.pages.dev
 180k-citi-anthropic-20261214.pages.dev
+18471-icloud.com
 1860750.xyz
 19349144-coinbase.com
 19506jjb.com
@@ -123,6 +124,7 @@
 42c7-1c3e-coinbase-listing-solana.pages.dev
 43acr-eo8-o89t-gk9pz-05122026-aa.pages.dev
 44433l.com
+45103-icloud.com
 46lk4-ok2-olt5-u58j4-02122026-aa.pages.dev
 477819.com
 485m6-s0b-om1w-ge3kh-05122026-aa.pages.dev
@@ -325,6 +327,7 @@ amazon-order-service.us
 amazon-publishers.co
 amazon-revss.com
 amazon-section-opal.vercel.app
+amazon-shopping-website.vercel.app
 amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
@@ -555,6 +558,7 @@ brendvost-biz-yulmarn-pluveth.pages.dev
 brentix-biz-glumvord-tarshen.pages.dev
 brexund-bizz-tromvask-zlendral.pages.dev
 brgbot.github.io
+bride-whatsapp.com.cn
 bridge-trezo-cdnn.onrender.com
 bridge-trezr-io-sso.square.site
 bright-elf-874be3.netlify.app
@@ -689,6 +693,7 @@ com-chz.vip
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+com.tl
 concave-mercury-608652.framer.app
 connect-trezorr-io-start-us.pages.dev
 connectdappspro.live
@@ -1002,6 +1007,7 @@ facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook192.blogspot.com
 facebook24-facebook.blogspot.com
+facebookaccount.net
 facebookaccountsmanager.blogspot.com
 facebookahla.blogspot.com
 facebookbfacebook.blogspot.com
@@ -1153,6 +1159,7 @@ godaddysites.com
 goku8.workers.dev
 gonyotrisma-eng.github.io
 goo.su
+google-accounts-support.com
 google-advertising.co.za
 google-alerter.com
 google-amazon-tesla.com
@@ -1613,6 +1620,7 @@ lgbwb-dxw-kq4l-rr4sp-01122026-aa.pages.dev
 lgyio-n1f-hngv-urw19-02122026-aa.pages.dev
 lhtct-5uy-01p8-5ahzj-12-10-2026-hh.pages.dev
 lhttps-www--roblox.com
+libreriavidalatam.tech
 lighthouse.storage
 linyilanhua.com
 live-ledgr-o.pages.dev
@@ -2024,6 +2032,7 @@ paykmc.com
 payment-rosy-phi.vercel.app
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
+paypal-sicherheits-check.com
 paypal-signin.netlify.app
 paypal-support-portal.com
 paypal-verify.vercel.app
@@ -2367,6 +2376,7 @@ sescalante-debug.github.io
 sethstais47-commits.github.io
 setrak.com.tr
 seur-paquete.zapto.org
+seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sew237.click
 sexy-whatsapp.blogspot.com
