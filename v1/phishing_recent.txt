@@ -681,6 +681,7 @@ coinbase-invest.com
 coinbase-login.framer.ai
 coinbase-redirector.web.app
 coinbase-signin.firebaseapp.com
+coinbase-signin.web.app
 coinbase-supportdesk.vercel.app
 coinbase-vault.firebaseapp.com
 coinbase-vault.onrender.com
@@ -711,6 +712,7 @@ contaboserver.net
 control-found-rocky-llp.trycloudflare.com
 coralbraswell614340gwzj3xpn-899.workers.dev
 cordovajewels-cmyk.github.io
+coretechstructure.com
 correosncr.cc
 corrverifca24.netlify.app
 costumer-claim-app.github.io
@@ -722,6 +724,7 @@ creyt.cl
 criticalsatellites.com
 criyptomcomlogin.webflow.io
 crn20265104.com
+cryptoagent.top
 cryptocom-web-start.square.site
 cryptocomapppasswordwithmyrecoveryphr.netlify.app
 cryptocomultlogin.netlify.app
@@ -735,6 +738,7 @@ currentnewsalerts.com
 customer-sp-hernandespule.pages.dev
 customer-sp-opwincouresilvia.pages.dev
 customercareassist.com
+customersupport-bankofamerica.com
 cute-zebra-164494.framer.app
 cyberfish.io
 cybersecure.vip
@@ -1311,6 +1315,7 @@ ibuypostoffices.com
 ic1oud-id.click
 icloud-a-in.com
 icloud-find.us
+icloud-findmy.dev
 icloud-finm.com
 icloud-fotos.app
 icloud-io.com
@@ -1381,6 +1386,7 @@ instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
 instagram-login-account.vercel.app
 instagram-login-page-mockup-amanda-vencimento.vercel.app
+instagram-login-page-navy.vercel.app
 instagram-login-page-two.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
@@ -2231,6 +2237,7 @@ raqfaro-mpt-vuzqeni-p9d7ka81.pages.dev
 raqvuri-mpt-fenzelo-r8x6me79.pages.dev
 raqvuro-mpt-zelmavi-r5x9me74.pages.dev
 rasmes.at
+ratereset.net
 ravdari-zulvuko-mavkelo.pages.dev
 ravkavi-zermuko-dazlori.pages.dev
 ravkelo-murkavi-zemlori.pages.dev
@@ -2697,6 +2704,7 @@ sp5ct12-zuvmari-biz.pages.dev
 sparxtools.github.io
 spcpartsblr.workers.dev
 spct-norquaventharium-1biz1-dramexolantis-xelzorianthus.pages.dev
+spcx14f.com
 spectrum-account-verification-107082.square.site
 spectrumbusiness-correspondence.netlify.app
 spetrum-mail-493t5.square.site
@@ -2932,6 +2940,7 @@ us44zoom.us
 us48zoom.us
 us50zoom.us
 us54zoom.us
+us73zoom.us
 usb-h29b.vercel.app
 uscbpgov.org
 uspostaldirect.com
@@ -3212,6 +3221,7 @@ xenqaro-mpt-fuzleni-k9x4pe87.pages.dev
 xenquri-mpt-zavmelo-k5x9pe64.pages.dev
 xfinity-106064.square.site
 xfinity-106534.square.site
+xfinitylog.mywire.org
 xfxq0-0fb-8o01-soda8-23-11-2026-aa.pages.dev
 xic-h29c.vercel.app
 ximploreno.pro
