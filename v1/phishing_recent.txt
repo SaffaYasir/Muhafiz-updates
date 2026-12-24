@@ -411,6 +411,7 @@ authaccess-control.com
 authentication.ms
 authenticationpaypal.com
 authenticdegree.com
+authorised-support.com
 auto-admin.pages.dev
 avafj-57w-huqy-h8cts-28-09-2026-hh.pages.dev
 avaturefed.net
@@ -1500,6 +1501,7 @@ joker3412.github.io
 josecountertops.ca
 joyful-gnome-60a2c8.netlify.app
 jqxzeo.sbs
+js-binance.cn
 jsyichenshop.com
 julioluan.github.io
 junettehanks544304gwcb3l7i.workers.dev
@@ -1587,6 +1589,7 @@ kucoinlogin.blogspot.com
 kucoinrewards.blogspot.com
 kucoinspro.com
 kucoinus.bar
+kunden-revolut.online
 kuzlavi-mervelo-ravkumo.pages.dev
 kuzlori-davzumo-mervako.pages.dev
 kuzmari-melzuko-davzari.pages.dev
@@ -1825,6 +1828,7 @@ microsoft-webteams.com
 microsoft0117.vercel.app
 microsoft365businessbasic.com
 microsoft365updates.com
+microsofth.com
 microsoftjk.eu.org
 microsoftonline-auth.com
 microsoftonline-sharepoint.online
@@ -2033,6 +2037,7 @@ ossama-instagram.vercel.app
 oth-h29h.vercel.app
 oucosifr-8eecqtw-goumpqhbnypq-vxu7ijv16j.pages.dev
 ouegw.org.cn
+outlook-0ffice365.com
 outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
@@ -2153,6 +2158,7 @@ prodrivers.eu
 produbenficios.pages.dev
 profil-facebook-saya.blogspot.com
 progran-shopee8.blogspot.com
+proxy-gateway.pages.dev
 pscg2-m3a-l5je-tub3v-01122026-aa.pages.dev
 pstmrk.it
 pt-instagram.blogspot.com
@@ -2166,6 +2172,7 @@ ptshopee969.blogspot.com
 ptu2h-gno-qh8a-7y7e9-05122026-hh.pages.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 pub-41faa40682e14506a2cb33840da30534.r2.dev
+pub-d7a50a1b6759481fb72019684b23f207.r2.dev
 pubgfreeucuz.netlify.app
 public-desktop-sso.square.site
 public-portal-ledgercom.square.site
@@ -2426,6 +2433,7 @@ shfiles.cc
 shipflyte.com
 shivam19114.github.io
 shivshantsaini-0612.github.io
+shm.to
 shopee-002.blogspot.com
 shopee-id-2025.blogspot.com
 shopee-id195.blogspot.com
@@ -2874,6 +2882,7 @@ trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
+trezor-support.dynv6.net
 trezor-wallets-json-loading.vercel.app
 trezor-wallets-json-patch.vercel.app
 trezorbackend.com
@@ -3111,6 +3120,7 @@ wed3-coinbase.com
 weebly.com
 weeblysite.com
 welcome-ledgrlive.pages.dev
+wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargochatservices.com
 wellsfargopayments.com
