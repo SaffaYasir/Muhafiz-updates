@@ -693,6 +693,7 @@ coinbase.am.in
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
+coinbasepayment.company
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
@@ -913,6 +914,7 @@ en-us-start-trez.pages.dev
 en-whatsapp.com
 encurtador.dev
 eng-gemini-app.typedream.app
+eng-starts-trezor-io.pages.dev
 eng-upholld-en.square.site
 enlacedirectointagram.blogspot.com
 enterprisesupportcenter.com
@@ -1501,6 +1503,7 @@ jllck-xx2-q188-vegb9-23-11-2026-aa.pages.dev
 jm7me-9h4-tl7h-kyzov-05122026-hh.pages.dev
 jm9gr-qky-mlok-muul6-02122026-aa.pages.dev
 jmh33-tph-p9kq-x2nkt-02122026-aa.pages.dev
+jobaid.shop
 jocular-rabanadas-1ad2b6.netlify.app
 johncarl-adlaon-507.workers.dev
 joker3412.github.io
@@ -1964,6 +1967,7 @@ netflixmedia.com
 netflixquebec.blogspot.com
 netflixsupport.help
 netflixvoid.org
+netflixvpn.asia
 netflixy-bixy.vercel.app
 netflixzap.com
 network-facebook.blogspot.com
@@ -2781,6 +2785,7 @@ suite-app-docs-trezr.typedream.app
 suite-trezor-auth-sso.typedream.app
 suite-trezr-hub.onrender.com
 sup-robertgaulin359.pages.dev
+supertest.icu
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
