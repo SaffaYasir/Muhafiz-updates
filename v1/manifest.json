@@ -9,16 +9,16 @@
    "size": 12408
   },
   "malware_c2_domains.txt": {
-   "sha256": "55bfb5506d5838d9ea864062648968e8328fdd06dd6c2cc30c79765d6bc1917c",
-   "size": 1309
+   "sha256": "b9d95db322c1914514fb2daf321f7173ee1fee9d7d9833ae785adf334c9db592",
+   "size": 1333
   },
   "malware_c2_ips.txt": {
    "sha256": "10a9caa7eda2e2f08c3614e17550e29e017a4b1ba613095ff952be72f7ee89ae",
    "size": 1001
   },
   "phishing_recent.txt": {
-   "sha256": "327c82ab110290249e8ca44c4ee30f6383eded9cd14ac5aeba8cdec9382267ea",
-   "size": 102992
+   "sha256": "0a3524a22e0bf8617df45da51925ec0146fa1deb6abb3f5a6a71501023cb42c1",
+   "size": 103110
   },
   "stalkerware.txt": {
    "sha256": "96cfeea6c70ef5a05cca646ae37b84810bf7854c30795c0dd8e6fb65d705b4c3",
@@ -26,6 +26,6 @@
   }
  },
  "format": 1,
- "published": "2026-12-25T20:07:34Z",
- "sequence": 1798229254
+ "published": "2026-12-26T09:04:33Z",
+ "sequence": 1798275873
 }
