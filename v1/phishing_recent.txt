@@ -714,6 +714,7 @@ com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-user.cc
 com.tl
+comcastflbulkmarketing.com
 concave-mercury-608652.framer.app
 connect-trezorr-io-start-us.pages.dev
 connectdappspro.live
@@ -1205,6 +1206,7 @@ google-meet-app.com
 google-paly-store-pakistani-dating-love.pages.dev
 google-static-09.com
 google.com
+google.xn--80ao21a
 google1208.com
 google1308.com
 googleapps.lk
@@ -2035,6 +2037,7 @@ online-signin.github.io
 onwr4-fqx-9zg4-qhxpt-01122026-aa.pages.dev
 onyxcaotings.com
 open-instagram.vercel.app
+open-login.io
 openai.qpon
 openanthropic.com
 opensea-six.vercel.app
@@ -2089,6 +2092,7 @@ paypal-sicherheits-check.com
 paypal-signin.netlify.app
 paypal-support-portal.com
 paypal-verify.vercel.app
+paypalbusterguanwangrukou.com.cn
 paypalcorp.blogspot.com
 paypall-login.blogspot.com
 paypall.shop
@@ -2322,6 +2326,7 @@ robbiewatkins31.workers.dev
 robiox.com.gr
 roblox-account.com
 roblox-log-inn.github.io
+roblox.com.ag
 roblox.com.am
 roblox.com.bo
 roblox.com.ee
@@ -2780,6 +2785,7 @@ steampoweredq.com
 stellular-basbousa-d848e0.netlify.app
 steuerquimica.cl
 strictly-by-invitation.workers.dev
+strong-whatsapp.hk.cn
 strutsupportsystems.com
 subtle-starship-976afd.netlify.app
 sudochip.github.io
@@ -2975,6 +2981,7 @@ us48zoom.us
 us50zoom.us
 us54zoom.us
 us73zoom.us
+us82zoom.us
 usb-h29b.vercel.app
 uscbpgov.org
 uspostaldirect.com
@@ -3256,6 +3263,7 @@ xenqaro-mpt-fuzleni-k9x4pe87.pages.dev
 xenquri-mpt-zavmelo-k5x9pe64.pages.dev
 xfinity-106064.square.site
 xfinity-106534.square.site
+xfinity-internetdeals.com
 xfinitylog.mywire.org
 xfxq0-0fb-8o01-soda8-23-11-2026-aa.pages.dev
 xic-h29c.vercel.app
