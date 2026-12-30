@@ -357,6 +357,7 @@ amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
 amazon-slots.rest
+amazon-us-1k.netlify.app
 amazon02222.blogspot.com
 amazonclon.netlify.app
 amazone-clone-by-lalit.netlify.app
@@ -389,6 +390,7 @@ app81-facebook.blogspot.com
 appcopharma.co
 apple-account-check.com
 apple-cl0ud.com
+apple-icloudfind.info
 apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleinc-support.info
@@ -565,6 +567,7 @@ bradescoblackconvite.world
 bradescochat.com
 bradescoconviteblackclub.world
 bradescodigital-american.express
+bradescoempresa.pro
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brainy-advantage-365597.framer.app
@@ -745,7 +748,9 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-security.vip
+com-token.cc
 com-user.cc
+com-web3.cc
 com.tl
 comcastflbulkmarketing.com
 concave-mercury-608652.framer.app
@@ -1152,6 +1157,7 @@ fiis1-w3t-a8q5-jwqjp-23-11-2026-aa.pages.dev
 financialalertsystem.com
 financiamientoempresarialweb.click
 find-icloud-app.click
+findiphone-icloud.com
 firstjob.me
 fivestarpf.com
 fkmk9-7fy-e7mi-h66a1-17-11-2026-aa.pages.dev
@@ -1666,6 +1672,7 @@ kucoindeep.com
 kucoinlogin.blogspot.com
 kucoinrewards.blogspot.com
 kucoinspro.com
+kucoinu.com
 kucoinus.bar
 kunden-revolut.online
 kup271.click
@@ -2119,6 +2126,7 @@ opensealogin1.blogspot.com
 openseavxr.vercel.app
 oqg-h29g.vercel.app
 orange-reunion-v2.webflow.io
+order3194.shop
 order38131.shop
 oreon.sbs
 organic-zebra-658936.framer.app
@@ -2410,6 +2418,7 @@ robbiewatkins31.workers.dev
 robiox.com.gr
 roblox-account.com
 roblox-log-inn.github.io
+roblox-login.com
 roblox.com.ag
 roblox.com.am
 roblox.com.bo
@@ -2561,6 +2570,7 @@ shopee9987.blogspot.com
 shopeeid524.blogspot.com
 shopeejkt-113.blogspot.com
 shubhanshvk.github.io
+shugarts-lawn-garden.com
 siddhant18-ops.github.io
 siddhesh2454.github.io
 sigmundmaggie4x0909ieg9.workers.dev
@@ -3236,6 +3246,7 @@ webaccess-alert.net
 webaccess-alerts.net
 webempresassafra.online
 webmaillch.codeberg.page
+webopens.com
 webpage-edge-start-trezo.pages.dev
 webshar.es
 websuites.io
