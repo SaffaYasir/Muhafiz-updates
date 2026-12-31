@@ -341,6 +341,7 @@ amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
 amazon-order-service.us
+amazon-promocode.com
 amazon-publishers.co
 amazon-revss.com
 amazon-section-opal.vercel.app
@@ -464,6 +465,7 @@ battery-support-ledger-livelogin-e7.vercel.app
 bau-sv.org
 bbl1j-ly5-9li5-0hpnj-02122026-aa.pages.dev
 bbva-online.com
+bbvaclub.buzz
 bbvaexperiences.com
 bbvalues.uk
 bbzn1-t29-63cf-4nz5x-03122026-aa.pages.dev
@@ -657,6 +659,7 @@ chanseo-ux.github.io
 chat-whatsapp-phi.vercel.app
 chat-whatsapp-verif.vercel.app
 chat-whatsappgruppe.pages.dev
+chatgpt-8kg.pages.dev
 chatgpt-breaf.com
 chatgpt-gcp.com
 chatgpt-vwas-us.com
@@ -681,6 +684,7 @@ clone-lab-vatshal.netlify.app
 clone-project-hazel.vercel.app
 cloud-itrust-access.square.site
 cloudaipartner.com
+cloudsign.site
 clwq8-50j-uhdj-d640p-22-11-2026-aa.pages.dev
 cnw-binance.com.cn
 codeandcanvas.io
@@ -846,6 +850,8 @@ dougtressaw8d734s1g9.workers.dev
 dow-nload-ledger-live--doc.typedream.app
 downloads-outlook.com
 dpd-ie-kmr.club
+dpd-ie-pack.ink
+dpd-ie-pack.xin
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -1028,6 +1034,7 @@ facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
+facebook-support-189876.de
 facebook-support-contact.vercel.app
 facebook-support-secure.vercel.app
 facebook-system.blogspot.com
@@ -1062,6 +1069,7 @@ facebooklogin-page.blogspot.com
 facebooklogin123.blogspot.com
 facebooklogin17.blogspot.com
 facebooklogin18.blogspot.com
+facebooklogin19.blogspot.com
 facebooklogin21.blogspot.com
 facebooklogin239.blogspot.com
 facebooklogin333.blogspot.com
@@ -1117,6 +1125,7 @@ fiis1-w3t-a8q5-jwqjp-23-11-2026-aa.pages.dev
 financiamientoempresarialweb.click
 find-icloud-app.click
 findiphone-icloud.com
+findmysystem-icloud.site
 firstjob.me
 fivestarpf.com
 fkmk9-7fy-e7mi-h66a1-17-11-2026-aa.pages.dev
@@ -1183,6 +1192,7 @@ gid4life.blogspot.com
 giftshopee-129.blogspot.com
 giftshopee-669.blogspot.com
 giftshopee496.blogspot.com
+gitbook.io
 gktechguvenlik.com
 glallegro.com
 glanvund-biz-plorveth-trunqar.pages.dev
@@ -1486,6 +1496,7 @@ isha-dev.com
 itau-cassino.com
 itau-portabilidade.pro
 itau-snowy.vercel.app
+itauempresa.com
 itauuruguay.netlify.app
 itauuy.vercel.app
 itcserv.net
@@ -1524,6 +1535,7 @@ jobaid.shop
 jobson-whatsapp.com
 jocular-rabanadas-1ad2b6.netlify.app
 johncarl-adlaon-507.workers.dev
+join-my-group-whatsapp-13k.pages.dev
 joker3412.github.io
 joyful-gnome-60a2c8.netlify.app
 jqxzeo.sbs
@@ -2333,9 +2345,12 @@ roblox.com.ee
 roblox.com.et
 roblox.com.gr
 roblox.com.kg
+roblox.com.kz
 roblox.com.ps
 roblox.com.pt
+roblox.com.ss
 roblox.et
+roblox.mw
 roblox.rw
 robloxrobuxnewupdssv2.blogspot.com
 roblx-loggin.netlify.app
@@ -3010,6 +3025,7 @@ webshar.es
 websuites.io
 webuypostoffices.net
 wed3-coinbase.com
+weebly.com
 weeblysite.com
 welcome-ledgrlive.pages.dev
 wellsfargo-finance.com
@@ -3192,6 +3208,7 @@ z1x0ulc64bx-ahvzmqkrfyjd-xuogukuzvq-lgbbfcmkkwek-3110288.pages.dev
 z997d-ubq-irly-iw6lf-19-11-2026-aa.pages.dev
 zafmuri-mpt-qelvano-p6d8ka74.pages.dev
 zafqeni-mpt-vulfaro-k9x6pe82.pages.dev
+zakupy.click
 zandor-biz-flimvax-quoltern.pages.dev
 zany-koala-755254.framer.app
 zapier.app
