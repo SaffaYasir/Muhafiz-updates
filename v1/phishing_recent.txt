@@ -511,6 +511,7 @@ bnyx0-ukv-grpg-zyg9n-01122026-aa.pages.dev
 boardadminkkdjhfgfgfgbdfdfdvjjgkgkgjr.netlify.app
 bofn-105761.square.site
 boisterous-torte-1e9e60.netlify.app
+bolt.host
 bonoshub.com
 bookermann.netlify.app
 booking-ledger-phi.vercel.app
@@ -677,6 +678,7 @@ coinbasepayment.company
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
+coinbaseupdate.app
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
@@ -887,6 +889,7 @@ en-ledgrlive-apps.pages.dev
 en-trezor-hardware-wallets.pages.dev
 en-us-start-trez.pages.dev
 en-whatsapp.com
+encuestasseleccionadasconrecompensa.lat
 encurtador.dev
 eng-gemini-app.typedream.app
 eng-starts-trezor-io.pages.dev
@@ -1041,6 +1044,7 @@ facebookmz.blogspot.com
 facebookpage-noreplycenter.com
 facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
+facebooks.com.vn
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
@@ -1110,6 +1114,7 @@ fwh.is
 fyqho.click
 fyriydfgcvxyjuf.blogspot.com
 g02.click
+g0ogle.com
 g4xzg-hip-lctj-u9h7v-04122026-aa.pages.dev
 g7inu-vou-r96q-i72y3-02122026-aa.pages.dev
 gailpembrooke.github.io
@@ -1393,6 +1398,7 @@ instagramlogin24.blogspot.com
 instagramlogin68.blogspot.com
 instagramlogin74.blogspot.com
 instagramlogin77.blogspot.com
+instagramlogin99.blogspot.com
 instagramloginpage111.blogspot.com
 instagramloginpassword.blogspot.com
 instagramloginsignup.vercel.app
@@ -1631,6 +1637,7 @@ login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
 login-trezurio.square.site
+login-zoom.com
 loquacious-marshmallow-dc3845.netlify.app
 lormelo-zavzari-davkumo.pages.dev
 lovefive-facebook.blogspot.com
@@ -1708,6 +1715,7 @@ meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
 meets-google.app
+mega-whatsapp.hk.cn
 mehdisalmi201-coder.github.io
 mellifluous-cuchufli-f95b1f.netlify.app
 mentallevel.es
@@ -1731,6 +1739,7 @@ metalix.pk
 metamask-connect.vercel.app
 metamask-docs-ctqr7yuof-consensys-ddffed67.vercel.app
 metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app
+metamask-docs-git-feat-branding-consensys-ddffed67.vercel.app
 metamask-docs-ldkp21iks-consensys-ddffed67.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
@@ -2230,6 +2239,7 @@ roblox-log-inn.github.io
 roblox-login.com
 roblox.com.ag
 roblox.com.ee
+roblox.com.et
 roblox.com.gr
 roblox.com.kg
 roblox.com.kz
@@ -2290,6 +2300,7 @@ sandhya312.github.io
 sangam941.github.io
 sanjivanisah.github.io
 santander-dev-week.vercel.app
+santander-serfin.com
 santanderarena.cl
 santandercitas.com
 santanderentingcitaprevia.es
@@ -2300,6 +2311,7 @@ satchellengineering.com
 scan-whatsapp.com.cn
 schubert-kamphausen.de
 schwab-guidance-demo.vercel.app
+scotiabank-secure.info
 scotiabank-uas6-cams.com
 scotiabankverify.com
 scotiaonline-preventfraud-scotiabank.com
@@ -2675,6 +2687,7 @@ uvongit.github.io
 uzzs5-wmk-swi2-b9cvu-05122026-hh.pages.dev
 v0-amzxmasgift.vercel.app
 v0-exodus-wallet-app.vercel.app
+v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
 v1-coinbase.com
 v588.cc
@@ -2882,6 +2895,7 @@ www-binance-us.com
 www-dana.netlify.app
 www-uspstracking.com
 www402-www0402.pages.dev
+wwwl-roblox.com
 wwwroblox.com.pl
 wwxzw-jt0-06vf-u9zei-01122026-aa.pages.dev
 wxpai-2xy-k04t-ou672-05122026-aa.pages.dev
