@@ -57,6 +57,7 @@ c2:api.free-spy.com,AppSpy
 c2:api.lifecircle.app,TrackView
 c2:api.mobilebackup.biz,NexSpy
 c2:api.mobilespy.at,MobileSpy
+c2:api.monimaster.com,ClevGuard
 c2:api.mycellspy.com,MyCellSpy
 c2:api.ogymogy.com,TheOneSpy
 c2:api.seniorsafetyapp.com,EasyLogger
@@ -84,6 +85,7 @@ c2:app-api.spyzie.com,Cocospy
 c2:app.antifurtodroid.com,AntiFurtoDroid
 c2:app.api.spyzie.wondershare.cn,Cocospy
 c2:app.foreverspy.com,Metasploit
+c2:app.refog.com,Hoverwatch
 c2:app.snoopza.com,Snoopza
 c2:app.xdspy.app,XDSpy
 c2:app.xyspy.com,TheTruthSpy
@@ -288,6 +290,7 @@ c2:m-media.thd.cc,mSpy
 c2:m.a-spy.com,AndroidSpy
 c2:m.asgardtech.ru,GPSTrackerLoki
 c2:m.lifecircle.app,TrackView
+c2:mbws.monimaster.com,ClevGuard
 c2:mcloud-api.thd.cc,mSpy
 c2:media-sync-a.copy9.com,TheTruthSpy
 c2:media-sync-a.exactspy.com,TheTruthSpy
@@ -406,6 +409,8 @@ c2:office.hw.cab,Hoverwatch
 c2:ogymoggy.firebaseio.com,TheOneSpy
 c2:olurdaolurdediler.shop,MobileTrackerFree
 c2:onespy-in-196211.firebaseio.com,OneSpy
+c2:ovh1.refog.com,Hoverwatch
+c2:ovh3.hw.cab,Hoverwatch
 c2:package.mrec24.com,Mrecorder
 c2:package2.mrec24.com,Mrecorder
 c2:panel.spy24.net,Spy24
@@ -882,6 +887,7 @@ cert:2FD8BEF4081F126D4DA655B40E9FC63F116DD857,Reptilicus
 cert:317A9577A5B2D0930D06E0D8D7427E2F8FCAD29D,Spyone
 cert:31A6ECECD97CF39BC4126B8745CD94A7C30BF81C,TheTruthSpy
 cert:32570AD62B2DF951A67251ACB49E39E96B8A43BA,BosSpy
+cert:32BDB3C30FE522E8233D7062240250CD10F095A6,Stalkerware
 cert:32F6E28DD3E2E61ED94446591E31F89AEE3A9BD2,Spyone
 cert:3397C095EAD93B13CC5B9979D1F3B4FAEF1D194C,KidsShield
 cert:339B5C1746A1CDEA945D51BBE967C1320AE73CC4,AndroidPolice
@@ -945,6 +951,7 @@ cert:5407E1CC26F28D6024E0384693045AEA2B24C5DA,Tracku
 cert:54E4D1ACDA9E3071D27AA7B6470E23F75BF1380B,Trackplus
 cert:554137DEE63BE07CE9687C5886244954277227F5,TrackMyPhones
 cert:558765849658A3821FE4054ED2C1FF6E28B4B8A0,AndroidMonitor
+cert:56B68386185872B233C454729F3464551D3F9B82,Hoverwatch
 cert:56BD8EB8A20904E4766D99F6D38D87466C44B114,AndroidSpy
 cert:56C8FA19250EDBA1A91A37F500DA91FBC0657B1F,SpyMug
 cert:56EF5244378FB6B4EF82D2B9E99BF41F7B97D93A,TheTruthSpy
@@ -1024,6 +1031,7 @@ cert:79C395148C34F0826E04B37A6632A53A7977A1AA,Spy24
 cert:7A22EB86FD8D817ED7BFAA03E7A280A03AF20779,XDSpy
 cert:7A55C057800823F710BF32A7D9865B300777E2D5,Tracku
 cert:7AFD651F96C7C938351396A53895C3C0704F6B96,HelloSpy
+cert:7CEE1AFF4D194A7E0585E1554AE392C19227E77B,ClevGuard
 cert:7D0F4308B87223AEEFFA65060F0F752E84D363BE,Tracku
 cert:7D9EDDE23B4D3D7AC459B06ECEBE8EA1350D4F8F,Trackplus
 cert:7DED7756C3DBE351A23BE061E989273888414FE6,Trackplus
@@ -1158,6 +1166,7 @@ cert:BC693B48B7EC988E275CF9E1CDAA1447A31717D9,Cerberus
 cert:BCA2BCB87F6E28FB403CED643311B135CA0DC0A2,AiSpyer
 cert:BD3986483D9B962B029D65BF34BF4B7C568FF204,Tracku
 cert:BEF28CC19ADFBEADC95137A2BD5035B6046666E9,AndroidPolice
+cert:BFB0C1872C08770FF24C0F982DE5BC535DD75585,ClevGuard
 cert:BFC4C15E35E3506095B42E2B428E4016B1FFA1AB,iMonitorSpy
 cert:BFF94895A64AEB38B5278BC41B1DB242CD82DA62,TheWiSpy
 cert:C1D83F5FFE3EC319FF103EC7346CDDF218B5634D,iKeyMonitor
@@ -1367,6 +1376,7 @@ pkg:com.android.core.mngz,Snoopza
 pkg:com.android.core.mnt,Hoverwatch
 pkg:com.android.core.mnta,Hoverwatch
 pkg:com.android.core.mntah,Hoverwatch
+pkg:com.android.core.mntay,Hoverwatch
 pkg:com.android.core.mntb,Hoverwatch
 pkg:com.android.core.mntd,Hoverwatch
 pkg:com.android.core.mnte,Hoverwatch
